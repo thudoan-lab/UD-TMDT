@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập HTML - Khoa Công Nghệ Thông Tin Kinh Doanh</title>
+    <style>
+        /* ===== Câu 2: Hình nền ===== */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0 auto;
+            max-width: 1100px;
+            padding: 10px 20px 40px;
+            background-color: #eef4fb;
+            /* lớp phủ trắng mờ để chữ dễ đọc trên hình nền */
+            background-image: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)),
+                              url("images/he-thong-thong-tin.jpg");
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+        }
+
+        /* ===== Câu 1 ===== */
+        .tieu-de-truong {
+            text-align: center;
+            color: blue;
+            font-weight: bold;
+        }
+        .tieu-de-khoa {
+            text-align: right;
+            color: red;
+            font-style: italic;
+        }
+
+        /* Chữ chạy */
+        marquee {
+            color: blue;
+            font-weight: bold;
+            font-style: italic;
+            font-size: 20px;
+            background: rgba(255, 255, 255, 0.7);
+            padding: 6px 0;
+        }
+
+        hr { margin: 30px 0 10px; }
+        .ten-cau { color: #0b5394; }
+
+        /* ===== Câu 3: danh sách ===== */
+        .ds-chuyen-nganh { font-weight: bold; }
+        .ds-chuyen-nganh ul ul { list-style-type: circle; }
+
+        /* ===== Câu 4: tin dọc ===== */
+        .tin-doc {
+            width: 300px;
+            margin-bottom: 25px;
+        }
+        .tin-doc img { width: 300px; display: block; }
+        .tin-doc h3 { font-weight: normal; font-size: 18px; margin: 10px 0 6px; }
+        .tin-doc p  { color: #777; font-size: 14px; line-height: 1.5; margin: 0; }
+
+        /* ===== Câu 5: 3 thẻ ngang ===== */
+        .hang-the { display: flex; gap: 25px; flex-wrap: wrap; }
+        .the {
+            width: 300px;
+            border: 1px solid #ddd;
+            background: #fff;
+            text-align: center;
+        }
+        .the img { width: 100%; display: block; }
+        .the h3 { font-weight: normal; font-size: 15px; margin: 15px 10px 10px; }
+        .the h3 a { color: #333; text-decoration: none; }
+        .the h3 a:hover { color: #0b5394; }
+        .the p  { color: #888; font-size: 13px; line-height: 1.5; margin: 0 15px 15px; }
+        .ds-lien-ket { font-weight: bold; }
+
+        /* ===== Câu 6 ===== */
+        .menu-nhanh a { font-weight: bold; }
+        .ve-dau-trang {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            background: #0b5394;
+            color: #fff;
+            padding: 8px 12px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        /* ===== Câu 7: bảng ===== */
+        .bang-phim {
+            border: 1px solid #999;
+            border-collapse: separate;
+            width: 420px;
+            font-family: "Times New Roman", Times, serif;
+            background: #fff;
+        }
+        .bang-phim th, .bang-phim td {
+            border: 1px solid #999;
+            text-align: center;
+            padding: 2px 6px;
+        }
+        .bang-phim .tieu-de-bang {
+            color: blue;
+            font-size: 26px;
+        }
+    </style>
+</head>
+<body>
+    <a id="top"></a>
+
+    <!-- ================= CÂU 1 ================= -->
+    <h1 class="tieu-de-truong">Chào mừng bạn đến website của trường ĐHKT TP.HCM</h1>
+    <h2 class="tieu-de-khoa">Khoa Công Nghệ Thông Tin Kinh Doanh</h2>
+
+    <!-- ================= CÂU 2 ================= -->
+    <!-- Hình nền: xem CSS của body -->
+    <!-- Nhạc nền: thẻ audio (tham khảo https://www.w3schools.com/html/html5_audio.asp) -->
+    <audio controls autoplay loop>
+        <source src="audio/nhac-nen.wav" type="audio/wav">
+        Trình duyệt của bạn không hỗ trợ thẻ audio.
+    </audio>
+
+    <!-- Chữ chạy -->
+    <marquee behavior="scroll" direction="left" scrollamount="6">
+        Chào mừng bạn đến website của trường ĐHKT TP.HCM
+    </marquee>
+
+    <!-- ================= CÂU 6 ================= -->
+    <hr>
+    <h2 class="ten-cau">Câu 6. Liên kết nhanh</h2>
+    <ul class="menu-nhanh">
+        <li><a href="#cau3">Câu 3</a></li>
+        <li><a href="#cau4">Câu 4</a></li>
+        <li><a href="#cau5">Câu 5</a></li>
+        <li><a href="#top">Về đầu trang</a></li>
+    </ul>
+    <p>
+        Câu 8: <a href="html4_to_html5.html">html4_to_html5.html</a> &nbsp;|&nbsp;
+        Câu 9: <a href="HTML5 Quiz_S.html">HTML5 Quiz_S.html</a>
+    </p>
+
+    <!-- ================= CÂU 3 ================= -->
+    <hr>
+    <h2 class="ten-cau" id="cau3">Câu 3. Danh sách</h2>
+
+    <ol type="I">
+        <li>Introdution
+            <ol type="1">
+                <li>Boy's Childhood</li>
+                <li>Girl's Childhood</li>
+            </ol>
+        </li>
+        <li>Developement
+            <ol type="1">
+                <li>Boy meets Girl</li>
+                <li>Boy and Girl fall in love</li>
+                <li>Boy and Girl have flight</li>
+            </ol>
+        </li>
+        <li>Climax</li>
+    </ol>
+
+    <div class="ds-chuyen-nganh">
+        <p>Danh sách chuyên ngành đào tạo:</p>
+        <ul>
+            <li>Đại học
+                <ul>
+                    <li>Hệ Thống thông tin quản lý</li>
+                    <li>Thương mại điện tử</li>
+                    <li>ERP</li>
+                </ul>
+            </li>
+            <li>Sau đại học
+                <ul>
+                    <li>Thạc sỹ Công nghệ thiết kế thông tin &amp; truyền thông</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- ================= CÂU 4 ================= -->
+    <hr>
+    <h2 class="ten-cau" id="cau4">Câu 4. Chương trình đào tạo</h2>
+    <p>Nội dung lấy từ trang <a href="https://bit.ueh.edu.vn/dao-tao" target="_blank">https://bit.ueh.edu.vn/dao-tao</a></p>
+
+    <div class="tin-doc">
+        <img src="images/cong-nghe-phan-mem.jpg" alt="Công nghệ Phần mềm">
+        <h3>Công nghệ Phần mềm</h3>
+        <p>Nhu cầu xã hội Cách mạng công nghiệp 4.0 giúp công nghệ thông tin và viễn thông (ICT)
+           xâm nhập mọi mặt đời sống kinh tế xã hội. ICT vì thế mà dần trở thành một trong những
+           mũi nhọn chiến...</p>
+    </div>
+
+    <div class="tin-doc">
+        <img src="images/thuong-mai-dien-tu.jpg" alt="Ngành Thương mại điện tử">
+        <h3>Ngành Thương mại điện tử</h3>
+        <p>Nhu cầu xã hội Ngành Thương mại điện tử (TMĐT) tại Việt Nam hiện nay đang có những
+           bước tăng...</p>
+    </div>
+
+    <!-- ================= CÂU 5 ================= -->
+    <hr>
+    <h2 class="ten-cau" id="cau5">Câu 5. Các chuyên ngành</h2>
+
+    <div class="hang-the">
+        <div class="the">
+            <a href="http://bit.ueh.edu.vn/cong-nghe-phan-mem/" target="_blank">
+                <img src="images/cong-nghe-phan-mem.jpg" alt="Công nghệ phần mềm">
+            </a>
+            <h3><a href="http://bit.ueh.edu.vn/cong-nghe-phan-mem/" target="_blank">CÔNG NGHỆ PHẦN MỀM</a></h3>
+            <p>Nhu cầu xã hội Cách mạng công nghiệp 4.0 giúp công nghệ thông tin và viễn thông (ICT) xâm nhập...</p>
+        </div>
+        <div class="the">
+            <a href="http://bit.ueh.edu.vn/chuyen-nganh-thuong-mai-dien-tu/" target="_blank">
+                <img src="images/thuong-mai-dien-tu.jpg" alt="Ngành thương mại điện tử">
+            </a>
+            <h3><a href="http://bit.ueh.edu.vn/chuyen-nganh-thuong-mai-dien-tu/" target="_blank">NGÀNH THƯƠNG MẠI ĐIỆN TỬ</a></h3>
+            <p>Nhu cầu xã hội Ngành Thương mại điện tử (TMĐT) tại Việt Nam hiện nay đang có những bước tăng...</p>
+        </div>
+        <div class="the">
+            <a href="http://bit.ueh.edu.vn/chuyen-nganh-he-thong-thong-tin-kinh-doanh/" target="_blank">
+                <img src="images/he-thong-thong-tin.jpg" alt="Hệ thống thông tin kinh doanh">
+            </a>
+            <h3><a href="http://bit.ueh.edu.vn/chuyen-nganh-he-thong-thong-tin-kinh-doanh/" target="_blank">HỆ THỐNG THÔNG TIN KINH DOANH</a></h3>
+            <p>Nhu cầu xã hội Hiện nay, ứng dụng công nghệ trong điều hành doanh nghiệp đang được các nhà quản...</p>
+        </div>
+    </div>
+
+    <ul class="ds-lien-ket">
+        <li>CÔNG NGHỆ PHẦN MỀM: link đến
+            <a href="http://bit.ueh.edu.vn/cong-nghe-phan-mem/" target="_blank">http://bit.ueh.edu.vn/cong-nghe-phan-mem/</a></li>
+        <li>Thương mại điện tử:
+            <a href="http://bit.ueh.edu.vn/chuyen-nganh-thuong-mai-dien-tu/" target="_blank">http://bit.ueh.edu.vn/chuyen-nganh-thuong-mai-dien-tu/</a></li>
+        <li>HỆ THỐNG THÔNG TIN KINH DOANH:
+            <a href="http://bit.ueh.edu.vn/chuyen-nganh-he-thong-thong-tin-kinh-doanh/" target="_blank">http://bit.ueh.edu.vn/chuyen-nganh-he-thong-thong-tin-kinh-doanh/</a></li>
+    </ul>
+
+    <!-- ================= CÂU 7 ================= -->
+    <hr>
+    <h2 class="ten-cau" id="cau7">Câu 7. Bảng</h2>
+
+    <table class="bang-phim">
+        <tr>
+            <th colspan="2" class="tieu-de-bang">Mạng nghệ thuật &amp; giải trí</th>
+        </tr>
+        <tr>
+            <th>Phim</th>
+            <th>Ngày chiếu</th>
+        </tr>
+        <tr>
+            <td>Sherlock Holmes</td>
+            <td>Thứ hai</td>
+        </tr>
+        <tr>
+            <td>Lovejoy</td>
+            <td>Thứ hai</td>
+        </tr>
+    </table>
+
+    <p><a href="#top">Về đầu trang</a></p>
+
+    <!-- Nút "Về đầu trang" luôn hiện ở góc màn hình -->
+    <a href="#top" class="ve-dau-trang">&uarr; Về đầu trang</a>
+</body>
+</html>

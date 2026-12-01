@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)http://www.dhark.com/html5intro/html5-forms/Exercises/quiz.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>HTML5 Quiz</title>
+<style>
+	body { font-family: Arial, Helvetica, sans-serif; max-width: 800px; margin: 20px auto; padding: 0 16px; }
+	li { margin-bottom: 18px; }
+	label { display: block; margin-bottom: 6px; }
+	input[type=text], input[type=number], input[type=date], input[type=url] { width: 320px; max-width: 100%; padding: 5px; }
+	/* Báo trực quan: ô hợp lệ viền xanh, ô sai viền đỏ (sau khi người dùng đã nhập) */
+	input:not(:placeholder-shown):invalid { border: 2px solid red; }
+	input:valid { border: 2px solid green; }
+	input[type=submit] { border: 1px solid #888; padding: 6px 16px; }
+</style>
+</head>
+<body>
+<h1>Quiz</h1>
+<form method="post" action="" id="quiz">
+	<ol>
+		<li>
+			<!-- Câu 1: chỉ chấp nhận màu hợp lệ (tên màu tiếng Anh hoặc mã hex #RGB / #RRGGBB) -->
+			<label for="q1">What color do you get when you mix red and yellow?</label>
+			<input type="text" name="q1" id="q1" list="colors"
+			       placeholder="Enter a color, e.g. blue or #0000ff"
+			       pattern="#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})|red|orange|yellow|green|blue|purple|violet|indigo|pink|brown|black|white|gray|grey|cyan|magenta|lime|navy|maroon|olive|teal|silver|gold|beige"
+			       title="Please enter a valid color name (e.g. orange) or a hex code (e.g. #ffa500)"
+			       required>
+			<datalist id="colors">
+				<option value="red"><option value="orange"><option value="yellow">
+				<option value="green"><option value="blue"><option value="purple">
+				<option value="pink"><option value="brown"><option value="black"><option value="white">
+			</datalist>
+		</li>
+		<li>
+			<!-- Câu 2: chỉ nhận số nguyên >= 20 -->
+			<label for="q2">What is the first primary number greater than 20?</label>
+			<input type="number" name="q2" id="q2" min="20" step="1"
+			       placeholder="Enter an integer &ge; 20"
+			       title="Please enter a whole number greater than or equal to 20"
+			       required>
+		</li>
+		<li>
+			<!-- Câu 3: bắt buộc nhập; chỉ cho phép chữ số 9 và các phép toán + - * / -->
+			<label for="q3">Using exactly four 9s and no other digits, write an equation which evaluates to 100. You may use addition (+), subtraction (-), multiplication (*), and division (/). Do not include spaces.</label>
+			<input type="text" name="q3" id="q3"
+			       placeholder="e.g. 9+9*9-9"
+			       pattern="[9+*\/\-]+"
+			       title="Only the digit 9 and the operators + - * / are allowed, with no spaces"
+			       required>
+		</li>
+		<li>
+			<!-- Câu 4: chỉ chấp nhận ngày hợp lệ -->
+			<label for="q4">What date was John F. Kennedy assassinated?</label>
+			<input type="date" name="q4" id="q4"
+			       placeholder="mm/dd/yyyy"
+			       title="Please choose a valid date"
+			       required>
+		</li>
+		<li>
+			<!-- Câu 5: chỉ chấp nhận URL hợp lệ -->
+			<label for="q5">What is the world's most popular search engine?</label>
+			<input type="url" name="q5" id="q5"
+			       placeholder="Enter a URL, e.g. https://www.example.com"
+			       title="Please enter a valid URL starting with http:// or https://"
+			       required>
+		</li>
+	</ol>
+	<input type=submit value=submit >
+	<!--add bar showing percentage of valid (but not necessarily correct) answers-->
+	<!--add bar showing percentage of correct answers-->
+</form>
+
+
+</body></html>

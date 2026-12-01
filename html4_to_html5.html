@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>HTML5 Structure - Khoa Công Nghệ Thông Tin Kinh Doanh</title>
+<style>
+	*:hover { outline: 5px solid rgb(255,0,0); }
+
+
+	section, header, hgroup, footer, nav, article, aside, figure, figcaption, aside,
+	.section, .header, .hgroup, .footer, .nav, .article, .aside, .figure, .figcaption, .aside {
+  		border: 1px solid rgb(255,255,255);
+  		background-color: rgba(153,153,153,.25);
+  		display: block;
+  		padding: 5px;
+  		margin: 5px;
+  	}
+
+  	section, aside,
+  	.section, .aside {
+  		float: left;
+  	}
+
+  	header, footer,
+  	.header, .footer {
+  		clear: both;
+  	}
+
+  	#pagecontent {
+  		margin: 0 auto;
+  		max-width: 1045px;
+  		min-width: 480px;
+  		width: 100%;
+  	}
+
+  	#pageheader, #pagefooter {
+  		max-width: 1020px;
+  		min-width: 480px;
+  		width: 100%;
+  	}
+  	#sectioncontent1 {
+  		max-width: 600px;
+  		min-width: 400px;
+  		width: 100%;
+
+  	}
+
+  	#asidecontent1 {
+  		max-width: 400px;
+  		width: 100%;
+  	}
+
+  	/* ---- Bổ sung để hiển thị nội dung giống hình mẫu ---- */
+  	body { font-family: "Times New Roman", Times, serif; }
+  	#pagehgroup { border: none; background: none; padding: 0; margin: 0; }
+  	.subtitle { margin: 10px 0; }
+  	.subtitle img { display: block; }
+  	#globalnav { text-align: center; padding: 25px 5px; }
+  	#globalnav a { margin: 0 8px; font-size: 14px; }
+  	.sectionheader h2 { font-size: 20px; margin: 20px 0; }
+  	.articleheader h3 { font-size: 14px; font-weight: normal; margin: 3px 5px; }
+  	article p, aside p { font-size: 14px; }
+  	figure img { display: block; max-width: 100%; }
+  	figcaption { font-size: 13px; font-style: italic; }
+  	footer p { font-size: 13px; margin: 3px 0; }
+</style>
+</head>
+<body>
+<div id="pagecontent" class="pagecontent">
+
+    <header id="pageheader" class="header pageheader">
+
+        <hgroup id="pagehgroup" class="pagehgroup">
+            <h1 class="sitename"><a href="index.html" rel="home" title="Home">HTML5 Structure</a></h1>
+            <p class="subtitle">
+                <img src="images/logo-bit.jpg" alt="Khoa Công Nghệ Thông Tin Kinh Doanh - School of Business Information Technology">
+            </p>
+        </hgroup>
+
+        <nav id="globalnav" class="nav globalnav">
+            <a href="https://bit.ueh.edu.vn/dao-tao" target="_blank">Chương trình Đại học</a>
+            <a href="https://bit.ueh.edu.vn/dao-tao" target="_blank">CT Liên thông Đại học</a>
+            <a href="https://bit.ueh.edu.vn/dao-tao" target="_blank">Chương trình Sau đại học</a>
+            <a href="https://bit.ueh.edu.vn/dao-tao" target="_blank">Chương trình quốc tế</a>
+        </nav>
+
+    </header>
+
+    <section id="sectioncontent1" class="section sectioncontent">
+        <header id="sectionheader1" class="header sectionheader">
+            <h2>Chương trình Đại học</h2>
+        </header>
+
+        <article id="articlecontent1" class="article articlecontent">
+            <header id="articleheader1" class="header articleheader">
+                <h3><a href="https://bit.ueh.edu.vn/dao-tao" target="_blank">Hệ thống hoạch định nguồn lực doanh nghiệp (ERP)</a></h3>
+            </header>
+            <p>Nhu cầu xã hội Hoạch định các nguồn lực một cách hiệu quả để nhắm đến mục tiêu giảm chi phí,
+               tăng sức cạnh tranh là một vấn đề mà mọi doanh nghiệp luôn phải đối mặt, nhất là trong thời kỳ
+               hội nhập hiện nay. Hệ thống hoạch định nguồn lực doanh nghiệp (ERP) [&hellip;]</p>
+            <figure id="figure1" class="figure">
+                <img src="images/erp.jpg" alt="Hệ thống ERP">
+                <figcaption class="figcaption">Hệ thống hoạch định nguồn lực doanh nghiệp (ERP)</figcaption>
+            </figure>
+            <footer id="articlefooter1" class="footer articlefooter">
+                <p>Chuyên ngành ERP &ndash; Khoa Công Nghệ Thông Tin Kinh Doanh</p>
+            </footer>
+        </article>
+
+        <article id="articlecontent2" class="article articlecontent">
+            <header id="articleheader2" class="header articleheader">
+                <h3><a href="http://bit.ueh.edu.vn/chuyen-nganh-thuong-mai-dien-tu/" target="_blank">Ngành Thương mại điện tử</a></h3>
+            </header>
+            <p>Nhu cầu xã hội Ngành Thương mại điện tử (TMĐT) tại Việt Nam hiện nay đang có những bước tăng [&hellip;]</p>
+            <figure id="figure2" class="figure">
+                <img src="images/thuong-mai-dien-tu.jpg" alt="Thương mại điện tử">
+                <figcaption class="figcaption">Ngành Thương mại điện tử</figcaption>
+            </figure>
+            <footer id="articlefooter2" class="footer articlefooter">
+                <p>Chuyên ngành Thương mại điện tử &ndash; Khoa Công Nghệ Thông Tin Kinh Doanh</p>
+            </footer>
+        </article>
+
+        <footer id="sectionfooter1" class="footer sectionfooter">
+            <p>Chương trình Đại học &ndash; Khoa Công Nghệ Thông Tin Kinh Doanh</p>
+        </footer>
+    </section>
+
+    <aside id="asidecontent1" class="aside asidecontent">
+        <header class="header sectionheader">
+            <h2>Liên kết</h2>
+        </header>
+
+        <article class="article">
+            <header class="header articleheader">
+                <h3><a href="http://bit.ueh.edu.vn/chuyen-nganh-he-thong-thong-tin-kinh-doanh/" target="_blank">Hệ thống thông tin kinh doanh</a></h3>
+            </header>
+            <figure class="figure">
+                <img src="images/httt-kinh-doanh.jpg" alt="Hệ thống thông tin kinh doanh">
+            </figure>
+            <p>Nhu cầu xã hội Hiện nay, ứng dụng công nghệ trong điều hành doanh nghiệp đang được các nhà quản trị quan tâm [&hellip;]</p>
+            <footer id="asidearticlefooter1" class="footer articlefooter">
+                <p>Chuyên ngành Hệ thống thông tin kinh doanh</p>
+            </footer>
+        </article>
+
+        <article class="article">
+            <header class="header articleheader">
+                <h3><a href="http://bit.ueh.edu.vn/cong-nghe-phan-mem/" target="_blank">Công nghệ phần mềm</a></h3>
+            </header>
+            <p>Nhu cầu xã hội Cách mạng công nghiệp 4.0 giúp công nghệ thông tin và viễn thông (ICT) xâm nhập [&hellip;]</p>
+            <footer class="footer articlefooter">
+                <p>Chuyên ngành Công nghệ phần mềm</p>
+            </footer>
+        </article>
+
+        <article class="article">
+            <header class="header articleheader">
+                <h3><a href="http://bit.ueh.edu.vn/chuyen-nganh-thuong-mai-dien-tu/" target="_blank">Thương mại điện tử</a></h3>
+            </header>
+            <p>Nhu cầu xã hội Ngành Thương mại điện tử (TMĐT) tại Việt Nam hiện nay đang có những bước tăng [&hellip;]</p>
+            <footer class="footer articlefooter">
+                <p>Chuyên ngành Thương mại điện tử</p>
+            </footer>
+        </article>
+
+        <footer class="footer articlefooter">
+            <p>Website: <a href="https://bit.ueh.edu.vn" target="_blank">bit.ueh.edu.vn</a></p>
+        </footer>
+    </aside>
+
+    <footer id="pagefooter" class="footer pagefooter">
+        <p>&copy; Khoa Công Nghệ Thông Tin Kinh Doanh &ndash; Trường Đại học Kinh tế TP.HCM (UEH)</p>
+    </footer>
+</div>
+</body>
+</html>

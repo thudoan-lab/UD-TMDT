@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio bài thực hành CSS cơ bản – Lab 04 của Đoàn Thị Anh Thư, học phần Phát triển ứng dụng TMĐT (UEH).">
+  <title>CSS cơ bản – Lab 04 | Đoàn Thị Anh Thư</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top"><span class="brand-mark">CSS</span>Anh Thư · Lab 04</a>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#exercises">Exercises</a>
+        <a href="#kien-thuc">Kiến thức</a>
+        <a href="#tu-danh-gia">Tự đánh giá</a>
+        <a href="../">Tất cả bài tập</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ 1. THÔNG TIN CÁ NHÂN ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="avatar">
+          <img src="images/avatar.jpg" alt="Ảnh đại diện của Đoàn Thị Anh Thư">
+        </div>
+        <div>
+          <p class="eyebrow">Chương 3 · CSS cơ bản · Lab 04</p>
+          <h1>Đoàn Thị <span>Anh Thư</span></h1>
+          <p class="lead">Sinh viên UEH. Đây là trang tổng hợp quá trình em thực hành CSS: từ việc tô màu một dòng tiêu đề đến dàn khoảng cách, nền và kiểu chữ cho cả trang.</p>
+          <ul class="info-list">
+            <li><span class="label">Mã số sinh viên</span><strong>88234020329</strong></li>
+            <li><span class="label">Lớp học phần</span><strong>26C3INF50902701</strong></li>
+            <li><span class="label">Học phần</span><strong>Phát triển ứng dụng TMĐT</strong></li>
+            <li><span class="label">GitHub</span><strong><a href="https://github.com/thudoan-lab" target="_blank" rel="noopener">github.com/thudoan-lab</a></strong></li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#exercises">Xem 13 Exercise ↓</a>
+            <a class="btn btn-ghost" href="https://github.com/thudoan-lab/UD-TMDT/tree/main/CSS-CoBan" target="_blank" rel="noopener">Mã nguồn trên GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. GIỚI THIỆU ============ -->
+    <section class="section" id="gioi-thieu">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Giới thiệu bài thực hành</span>
+          <h2>Lab 04 – Introduction to CSS</h2>
+        </div>
+        <div class="intro-grid">
+          <div>
+            <p>Lab 04 dùng chung một trang mẫu “Share Your Travels” về công viên Central Park. Qua 13 Exercise, em lần lượt thêm CSS vào trang HTML vốn chỉ có nội dung thô: đầu tiên là style nội tuyến, sau đó chuyển sang style nhúng và file CSS riêng, rồi luyện các loại bộ chọn, quy tắc cascade, mô hình hộp, ảnh nền và kiểu chữ.</p>
+            <p>Mục tiêu của bài là hiểu được HTML lo phần <em>nội dung</em>, còn CSS lo phần <em>trình bày</em>. Khi tách riêng hai phần này, cùng một nội dung có thể đổi giao diện hoàn toàn mà không phải sửa HTML. Đây cũng là cách các website thương mại điện tử giữ giao diện thống nhất trên hàng nghìn trang sản phẩm.</p>
+          </div>
+          <ul class="css-roles">
+            <li><strong>Định dạng giao diện</strong><span>Màu sắc, font chữ, nền, viền giúp trang có nhận diện riêng.</span></li>
+            <li><strong>Bố cục</strong><span>Margin, padding, display quyết định các khối nằm ở đâu và cách nhau bao xa.</span></li>
+            <li><strong>Trải nghiệm người dùng</strong><span>Trạng thái hover, cỡ chữ dễ đọc, khoảng cách dòng hợp lý giúp người dùng thao tác thoải mái.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. DANH SÁCH EXERCISE ============ -->
+    <section class="section section-alt" id="exercises">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Kết quả thực hành</span>
+          <h2>13 Exercise chia thành 4 nhóm</h2>
+          <p>Mỗi Exercise nằm trong một thư mục riêng (<code>Lab04/ExerciseXX/</code>) gồm file HTML và CSS tương ứng. Bấm vào từng bài để xem kết quả trên trình duyệt.</p>
+        </div>
+
+        <div class="group-grid">
+          <article class="group-card">
+            <span class="range">Exercise 4.1 – 4.3</span>
+            <h3>Ba cách thêm CSS</h3>
+            <p>So sánh inline style, embedded style sheet và external style sheet trên cùng một trang.</p>
+            <ul class="ex-links">
+              <li><a href="Lab04/Exercise01/lab04-exercise01.html"><span><b>4.1</b>Adding Styles</span></a></li>
+              <li><a href="Lab04/Exercise02/lab04-exercise02.html"><span><b>4.2</b>Embedded Style Sheets</span></a></li>
+              <li><a href="Lab04/Exercise03/lab04-exercise03.html"><span><b>4.3</b>External Style Sheets</span></a></li>
+            </ul>
+          </article>
+
+          <article class="group-card">
+            <span class="range">Exercise 4.4 – 4.7</span>
+            <h3>CSS Selectors</h3>
+            <p>Chọn phần tử theo tên thẻ, class, id, thuộc tính, trạng thái liên kết và vị trí trong cây tài liệu.</p>
+            <ul class="ex-links">
+              <li><a href="Lab04/Exercise04/lab04-exercise04.html"><span><b>4.4</b>Element, Class &amp; ID Selectors</span></a></li>
+              <li><a href="Lab04/Exercise05/lab04-exercise05.html"><span><b>4.5</b>Attribute Selectors</span></a></li>
+              <li><a href="Lab04/Exercise06/lab04-exercise06.html"><span><b>4.6</b>Pseudo Selectors &amp; Lists</span></a></li>
+              <li><a href="Lab04/Exercise07/lab04-exercise07.html"><span><b>4.7</b>Contextual Selectors</span></a></li>
+            </ul>
+          </article>
+
+          <article class="group-card">
+            <span class="range">Exercise 4.8 – 4.10</span>
+            <h3>Cascade, Box Model &amp; Background</h3>
+            <p>Thứ tự ưu tiên giữa các quy tắc, mô hình hộp margin – border – padding và ảnh nền, sprite.</p>
+            <ul class="ex-links">
+              <li><a href="Lab04/Exercise08/lab04-exercise08.html"><span><b>4.8</b>CSS Cascade</span></a></li>
+              <li><a href="Lab04/Exercise09/lab04-exercise09.html"><span><b>4.9</b>Borders, Margins &amp; Padding</span></a></li>
+              <li><a href="Lab04/Exercise10/lab04-exercise10.html"><span><b>4.10</b>Background Style</span></a></li>
+            </ul>
+          </article>
+
+          <article class="group-card">
+            <span class="range">Exercise 4.11 – 4.13</span>
+            <h3>Font &amp; Paragraphs</h3>
+            <p>Cỡ chữ bằng px/rem, font Google (Lobster, Lato) và định dạng đoạn văn.</p>
+            <ul class="ex-links">
+              <li><a href="Lab04/Exercise11/lab04-exercise11.html"><span><b>4.11</b>CSS Font Sizes</span></a></li>
+              <li><a href="Lab04/Exercise12/lab04-exercise12.html"><span><b>4.12</b>CSS Fonts</span></a></li>
+              <li><a href="Lab04/Exercise13/lab04-exercise13.html"><span><b>4.13</b>CSS Paragraphs</span></a></li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="all-link"><a class="btn" href="Lab04/">Xem bảng tổng hợp Lab 04 →</a></p>
+      </div>
+    </section>
+
+    <!-- ============ 4. KIẾN THỨC ĐÃ HỌC ============ -->
+    <section class="section" id="kien-thuc">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Kiến thức &amp; kỹ năng</span>
+          <h2>Những điều em rút ra sau Lab 04</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill">
+            <div class="icon">&lt;/&gt;</div>
+            <h3>Đặt CSS ở đâu cho hợp lý</h3>
+            <p>Inline style tiện để thử nhanh nhưng khó bảo trì. Style nhúng chỉ dùng cho một trang. File CSS riêng dùng được cho nhiều trang, nên là lựa chọn mặc định của em.</p>
+          </div>
+          <div class="skill">
+            <div class="icon">#.</div>
+            <h3>Chọn đúng phần tử</h3>
+            <p>Ngoài tên thẻ, class và id, em biết chọn theo thuộc tính (<code>[title^=…]</code>), theo trạng thái (<code>:hover</code>) và theo quan hệ cha – con – anh em (<code>section&gt;p</code>, <code>h3+p</code>, <code>h3~p</code>).</p>
+          </div>
+          <div class="skill">
+            <div class="icon">!&gt;</div>
+            <h3>Vì sao một quy tắc “thắng”</h3>
+            <p>Trình duyệt xét độ cụ thể trước (id &gt; class &gt; thẻ), nếu bằng nhau thì quy tắc viết sau thắng. Inline style luôn đè lên style nhúng, còn giá trị kế thừa thì yếu nhất.</p>
+          </div>
+          <div class="skill">
+            <div class="icon">[ ]</div>
+            <h3>Mô hình hộp</h3>
+            <p>Mỗi phần tử là một hộp gồm nội dung, padding, border, margin. Em hiểu thêm hiện tượng margin dọc bị gộp và việc reset CSS để không phụ thuộc mặc định của trình duyệt.</p>
+          </div>
+          <div class="skill">
+            <div class="icon">bg</div>
+            <h3>Nền, ảnh nền và sprite</h3>
+            <p>Dùng <code>background-position</code> âm để “cắt” một biểu tượng nhỏ trong ảnh sprite lớn, giúp trang chỉ phải tải một file ảnh thay vì nhiều file.</p>
+          </div>
+          <div class="skill">
+            <div class="icon">Aa</div>
+            <h3>Kiểu chữ và đoạn văn</h3>
+            <p>Cỡ chữ theo <code>rem</code> co giãn theo cài đặt người dùng. Font nhúng từ Google Fonts, căn lề, thụt đầu dòng, giãn dòng và đổ bóng chữ giúp nội dung dễ đọc hơn.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. TỰ ĐÁNH GIÁ ============ -->
+    <section class="section section-alt" id="tu-danh-gia">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Tự đánh giá</span>
+          <h2>Sau khi hoàn thành Lab 04</h2>
+        </div>
+        <div class="reflection-grid">
+          <blockquote class="reflection">
+            <p>Qua Lab 04, em hiểu rõ cách CSS tách phần trình bày khỏi nội dung HTML và cách trình duyệt chọn quy tắc dựa trên cascade, specificity. Exercise 4.8 hữu ích nhất vì giải thích được vì sao có lúc em viết CSS mà trang không thay đổi. Exercise 4.10 khó nhất, vì phải tính đúng tọa độ âm của <code>background-position</code> mới lấy được biểu tượng trong ảnh sprite. Với website thương mại điện tử, em có thể dùng các kỹ thuật này để làm thẻ sản phẩm có viền, padding và bo góc đồng đều, menu danh mục đổi màu khi hover, nút “Mua ngay” nổi bật và khu vực đánh giá dễ đọc nhờ cỡ chữ rem và line-height hợp lý. Em cần luyện thêm Flexbox, Grid, thiết kế responsive cho điện thoại và cách tổ chức file CSS gọn gàng khi dự án lớn hơn.</p>
+            <footer>— Đoàn Thị Anh Thư</footer>
+          </blockquote>
+          <ul class="ecom-list">
+            <li><span class="tag">Trang chủ</span>Banner, danh mục, khoảng cách giữa các khối nhất quán nhờ margin/padding.</li>
+            <li><span class="tag">Danh sách SP</span>Lưới thẻ sản phẩm, bỏ bullet của list, menu ngang bằng <code>display</code>.</li>
+            <li><span class="tag">Hover</span>Đổi màu liên kết và nút bằng <code>:hover</code> để người dùng biết chỗ nào bấm được.</li>
+            <li><span class="tag">Thẻ SP</span>Viền, bo góc, nền và giá nổi bật để so sánh nhanh.</li>
+            <li><span class="tag">Đánh giá</span>Class riêng cho tên người đánh giá, chữ nghiêng, đường kẻ phân cách.</li>
+            <li><span class="tag">Khả năng đọc</span>Cỡ chữ rem, line-height, độ tương phản màu đủ lớn.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2026 Đoàn Thị Anh Thư · MSSV 88234020329 · Lớp 26C3INF50902701</span>
+      <span><a href="../">← Tất cả bài tập học phần</a> · <a href="https://github.com/thudoan-lab/UD-TMDT" target="_blank" rel="noopener">Repository</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>

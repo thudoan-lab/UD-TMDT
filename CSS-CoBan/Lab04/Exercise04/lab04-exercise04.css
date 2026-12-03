@@ -14,3 +14,15 @@ h1, h2, h3 {
 body {
  font-family: Georgia, Cambria, "Times New Roman", serif;
 }
+
+/* Bước 3: dùng id selector #reviews.
+   Bước 4: đổi thành h3#reviews – kết quả giống nhau nhưng cụ thể hơn */
+h3#reviews {
+   border-bottom: solid 3pt #213643;
+   color: #ed8030;
+}
+/* Bước 6: class selector */
+.first {
+   color: #728B96;
+   font-style: italic;
+}

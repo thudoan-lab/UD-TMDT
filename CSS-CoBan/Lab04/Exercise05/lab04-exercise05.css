@@ -6,6 +6,13 @@ body {
  font-family: Georgia, Cambria, "Times New Roman", serif;
 }
 
-
-
-
+/* Bước 2: [title]            -> chọn mọi phần tử có thuộc tính title
+   Bước 3: [title="Calgary"]  -> chỉ phần tử có title đúng bằng "Calgary"
+   Bước 4: [title*="Calgary"] -> title CHỨA chữ "Calgary"
+   Bước 5: [title^="Calgary"] -> title BẮT ĐẦU bằng "Calgary" (kết quả cuối) */
+[title^="Calgary"] {
+   cursor: help;
+   text-decoration: none;
+   padding-bottom: 3px;
+   border-bottom: 2px dotted blue;
+}

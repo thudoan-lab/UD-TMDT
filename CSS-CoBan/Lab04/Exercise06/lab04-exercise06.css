@@ -21,3 +21,31 @@ body {
    color: #728B96;
    font-style: italic;
 }
+
+/* Bước 2: trạng thái liên kết chưa xem / đã xem */
+a:link {
+   font-weight: bold;
+   color: #47B3D7;
+}
+a:visited {
+   color: #BB78FF;
+}
+/* Bước 4: trạng thái hover */
+a:hover {
+   background-color: #FFFF99;
+}
+/* Bước 5–7: bỏ bullet, hiển thị inline, thêm margin
+   (margin trên/dưới bị bỏ qua với phần tử inline) */
+nav ul li {
+   list-style: none;
+   display: inline;
+   margin: 1em;
+}
+/* Bước 8 */
+nav {
+   padding: 0.25em;
+}
+/* Bước 9: vùng hover của liên kết bằng chiều cao thanh nav */
+nav a {
+   padding: 0.25em;
+}

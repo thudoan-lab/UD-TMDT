@@ -18,3 +18,12 @@ body {
    color: #ed8030;
 }
 
+/* Bước 2: p            -> mọi thẻ <p>
+   Bước 3: section p    -> <p> nằm trong <section> (trừ <p> trong footer)
+   Bước 4: div p        -> <p> nằm trong <div> (các bình luận)
+   Bước 5: section>p    -> <p> là con TRỰC TIẾP của <section>
+   Bước 6: h3+p         -> <p> đứng NGAY SAU <h3>
+   Bước 7: h3~p         -> mọi <p> cùng cấp, đứng sau <h3> (kết quả cuối) */
+h3~p {
+   color: #983C2A;
+}

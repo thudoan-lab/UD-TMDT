@@ -21,6 +21,7 @@ Mỗi bài tập là một thư mục riêng, có `index.html` và `README.md` c
 | 3 | [`Tiki-UI-Improvement/`](Tiki-UI-Improvement/) | Chương 1 – cải tiến thẻ sản phẩm Tiki | https://thudoan-lab.github.io/UD-TMDT/Tiki-UI-Improvement/ |
 | 4 | [`HTML-CoBan/`](HTML-CoBan/) | Bài tập HTML câu 1–9 | https://thudoan-lab.github.io/UD-TMDT/HTML-CoBan/ |
 | 5 | [`CSS-CoBan/`](CSS-CoBan/) | Chương 3 – CSS cơ bản, Lab 04 | https://thudoan-lab.github.io/UD-TMDT/CSS-CoBan/ |
+| 6 | [`javascript/`](javascript/) | JavaScript – Anh Hùng JS, Bài tập 1–4 | https://thudoan-lab.github.io/UD-TMDT/javascript/bai1.html |
 
 ## Ghi chú về việc gộp repository
 

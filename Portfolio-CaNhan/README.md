@@ -29,6 +29,6 @@ assets/
 
 ## Đưa website lên GitHub Pages
 
-Trong repository trên GitHub, mở **Settings → Pages**, chọn **Deploy from a branch**, chọn nhánh `main` và thư mục `/ (root)`, sau đó lưu. GitHub Pages sẽ xuất bản trang `index.html` ở thư mục gốc.
+Trong repository trên GitHub, mở **Settings → Pages**, chọn **Deploy from a branch**, chọn nhánh `main` và thư mục `/ (root)`, sau đó lưu. Sau khi gộp repo, trang này nằm tại https://thudoan-lab.github.io/UD-TMDT/Portfolio-CaNhan/
 
 > Toàn bộ nhân vật, tổ chức, thành tựu, số liệu và dự án trên website này đều là hư cấu, được xây dựng phục vụ mục đích giáo dục.

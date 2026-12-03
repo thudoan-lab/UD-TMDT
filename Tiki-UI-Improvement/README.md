@@ -29,7 +29,7 @@ Sau khi khảo sát website Tiki, tôi chọn cải tiến **thẻ sản phẩm 
 
 ## 5. Cách chạy
 - Cách 1: mở file `index.html` bằng trình duyệt.
-- Cách 2: xem bản online tại GitHub Pages: https://thudoan-lab.github.io/tiki-ui-improvement/
+- Cách 2: xem bản online tại GitHub Pages: https://thudoan-lab.github.io/UD-TMDT/Tiki-UI-Improvement/
 
 Cấu trúc thư mục:
 ```

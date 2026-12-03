@@ -3,15 +3,15 @@
 Bài tập cá nhân học phần **Phát triển ứng dụng WEB/TMĐT** – Trường Đại học Kinh tế TP.HCM (UEH).
 Giảng viên: TS. Nguyễn Mạnh Tuấn.
 
-- **Xem trực tiếp:** https://thudoan-lab.github.io/BaiTap_HTML/
-- **Mã nguồn:** https://github.com/thudoan-lab/BaiTap_HTML
+- **Xem trực tiếp:** https://thudoan-lab.github.io/UD-TMDT/HTML-CoBan/
+- **Mã nguồn:** https://github.com/thudoan-lab/UD-TMDT/tree/main/HTML-CoBan
 
 ---
 
 ## 1. Cấu trúc thư mục
 
 ```
-BaiTap_HTML/
+HTML-CoBan/
 ├── index.html            # Câu 1 – 7 (gộp trong một trang)
 ├── html4_to_html5.html   # Câu 8 – HTML5 layout
 ├── HTML5 Quiz_S.html     # Câu 9 – HTML5 form

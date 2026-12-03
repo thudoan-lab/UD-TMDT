@@ -20,7 +20,7 @@ Sau khi khảo sát website Tiki, em chọn cải tiến **thẻ sản phẩm tr
 
 ## 5. Cách chạy
 Mở file `index.html` bằng trình duyệt.
-Hoặc xem bản online tại GitHub Pages: https://thudoan-lab.github.io/ecommerce-ui-improvement/
+Hoặc xem bản online tại GitHub Pages: https://thudoan-lab.github.io/UD-TMDT/Ecommerce-UI-Improvement/
 
 ## 6. Cải tiến đã thực hiện
 **Vấn đề ban đầu:** Trên Tiki, khi tìm "iphone", thẻ sản phẩm chỉ ghi số lượng màu (ví dụ "2 Màu"), không ghi màu gì và không ghi dung lượng. Khách phải bấm vào từng sản phẩm mới biết, khó so sánh.

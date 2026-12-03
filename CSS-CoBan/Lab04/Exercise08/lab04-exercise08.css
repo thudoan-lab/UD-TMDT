@@ -3,3 +3,22 @@ body {
   color: red;
 }
 
+/* Bước 2: quy tắc trực tiếp lên div và p thắng giá trị kế thừa từ body */
+div {
+  font-weight: normal;
+  color: magenta;
+}
+p {
+  color: green;
+}
+
+/* Bước 3: class selector thắng element selector,
+   id selector thắng class selector (specificity) */
+.last {
+  color: blue;
+}
+
+#verylast {
+  color: orange;
+  font-size: 16pt;
+}

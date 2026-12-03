@@ -1,5 +1,13 @@
-
-
+/* Bước 2: CSS reset – đặt ở ĐẦU file để xoá định dạng mặc định của trình duyệt */
+header, footer, nav, main, article, section, figure, figcaption, h1, h2,
+h3, ul, li, body, div, p, img
+{
+   margin: 0;
+   padding: 0;
+   font-size: 100%;
+   vertical-align: baseline;
+   border: 0;
+}
 header, footer {
   color: white;
   background-color: #213643;
@@ -47,6 +55,16 @@ nav a {
    padding: 0.25em;
 }
 
-
-
-
+/* Bước 3–6: margin -> background -> padding -> border (CSS Box Model) */
+figure {
+   margin: 2em;
+   background-color: #EEEEEE;
+   padding: 1.5em;
+   border: solid 1px #999999;
+}
+/* Bước 7: margin của đoạn văn phía trên figure. Khoảng cách giữa đoạn văn và
+   figure KHÔNG tăng thêm vì margin dọc của hai khối liền kề bị gộp
+   (margin collapsing): chỉ lấy giá trị lớn hơn (2em), không cộng dồn. */
+h3+p+p {
+   margin: 2em;
+}

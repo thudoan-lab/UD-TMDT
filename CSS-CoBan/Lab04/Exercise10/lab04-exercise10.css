@@ -42,3 +42,32 @@ nav {
    padding: 0.25em;
 }
 
+/* Bước 2: hộp bo góc bên trong figure */
+figure div {
+   margin-top: 0.25em;
+   font-size: 70%;
+   padding: 0.5em;
+   width: 485px;
+   background-color: #9FAAB0;
+   border: solid 1px #999999;
+   border-radius: 4px;
+}
+
+/* Bước 3–4 (đã thử, sau đó comment lại theo bước 7):
+figure div p {
+  background: url(../images/share.png) no-repeat;
+  padding-left: 18px;
+  background-position: 0 4px;
+}
+*/
+
+/* Bước 8: CSS sprite – chỉ hiển thị biểu tượng "share" 14x14 trong ảnh
+   glyphicons-halflings.png bằng background-position âm */
+span.share {
+  display: inline-block;
+  background: url(../images/glyphicons-halflings.png) no-repeat;
+  width: 14px;
+  height: 14px;
+  background-position: -120px -72px;
+  padding-right: 5px;
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tổng hợp các bài tập học phần Phát triển ứng dụng TMĐT – Đoàn Thị Anh Thư (UEH).">
+  <title>Phát triển ứng dụng TMĐT – Bài tập | Đoàn Thị Anh Thư</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#172438; --paper:#f7f6f2; --sage:#9baa91; --line:#e2e0d8; --muted:#5d6675; --blue:#2f6fe0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Be Vietnam Pro", system-ui, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.6; }
+    .container { width: min(1000px, 100% - 2.5rem); margin-inline: auto; }
+    header { padding: 3.5rem 0 3rem; background: var(--ink); color: #fff; }
+    header p.kicker { margin: 0; color: var(--sage); font-size: .8rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+    header h1 { margin: .4rem 0 .6rem; font-size: clamp(1.8rem, 4.5vw, 2.8rem); line-height: 1.15; }
+    header .meta { margin: 0; color: #c9d4df; }
+    header .meta a { color: #fff; }
+    main { padding: 3rem 0 4rem; }
+    .list { display: grid; gap: 1rem; margin: 0; padding: 0; list-style: none; counter-reset: bt; }
+    .item { display: grid; grid-template-columns: 56px 1fr auto; gap: 1.2rem; align-items: center; padding: 1.2rem 1.4rem;
+            background: #fff; border: 1px solid var(--line); border-radius: 14px; transition: transform .2s, box-shadow .2s; }
+    .item:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(23,36,56,.1); }
+    .item::before { counter-increment: bt; content: counter(bt, decimal-leading-zero); display: grid; place-items: center;
+            width: 56px; height: 56px; border-radius: 12px; background: var(--ink); color: var(--sage); font-weight: 700; font-size: 1.1rem; }
+    .item.new::before { background: var(--sage); color: var(--ink); }
+    .item h2 { margin: 0; font-size: 1.1rem; }
+    .item p { margin: .2rem 0 0; color: var(--muted); font-size: .92rem; }
+    .item code { font-size: .85em; background: #eef0f3; padding: .05rem .35rem; border-radius: 5px; }
+    .links { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: flex-end; }
+    .links a { padding: .5rem .95rem; border-radius: 999px; font-size: .88rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
+    .links .view { background: var(--ink); color: #fff; }
+    .links .src { border: 1px solid var(--line); color: var(--ink); }
+    .links a:hover { opacity: .85; }
+    footer { padding: 1.5rem 0; color: var(--muted); font-size: .88rem; text-align: center; }
+    @media (max-width: 640px) {
+      .item { grid-template-columns: 44px 1fr; }
+      .item::before { width: 44px; height: 44px; font-size: .95rem; }
+      .links { grid-column: 1 / -1; justify-content: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <p class="kicker">UEH · Học phần Phát triển ứng dụng TMĐT</p>
+      <h1>Tổng hợp bài tập của Đoàn Thị Anh Thư</h1>
+      <p class="meta">MSSV 88234020329 · Lớp học phần 26C3INF50902701 · <a href="https://github.com/thudoan-lab" target="_blank" rel="noopener">github.com/thudoan-lab</a></p>
+    </div>
+  </header>
+
+  <main class="container">
+    <ol class="list">
+      <li class="item">
+        <div><h2>Portfolio cá nhân</h2><p>Bài tập đầu tiên của học phần: trang portfolio HTML/CSS/JS, triển khai bằng GitHub Pages. <code>Portfolio-CaNhan/</code></p></div>
+        <div class="links"><a class="view" href="Portfolio-CaNhan/">Xem trang</a><a class="src" href="https://github.com/thudoan-lab/UD-TMDT/tree/main/Portfolio-CaNhan">Mã nguồn</a></div>
+      </li>
+      <li class="item">
+        <div><h2>Chương 1 – E-commerce UI Improvement</h2><p>Phân tích và cải tiến thẻ sản phẩm trên trang tìm kiếm của Tiki. <code>Ecommerce-UI-Improvement/</code></p></div>
+        <div class="links"><a class="view" href="Ecommerce-UI-Improvement/">Xem trang</a><a class="src" href="https://github.com/thudoan-lab/UD-TMDT/tree/main/Ecommerce-UI-Improvement">Mã nguồn</a></div>
+      </li>
+      <li class="item">
+        <div><h2>Chương 1 – Tiki UI Improvement</h2><p>Phiên bản hoàn chỉnh thẻ sản phẩm Tiki: hiện màu sắc, dung lượng và giá ngay trên danh sách. <code>Tiki-UI-Improvement/</code></p></div>
+        <div class="links"><a class="view" href="Tiki-UI-Improvement/">Xem trang</a><a class="src" href="https://github.com/thudoan-lab/UD-TMDT/tree/main/Tiki-UI-Improvement">Mã nguồn</a></div>
+      </li>
+      <li class="item">
+        <div><h2>HTML cơ bản</h2><p>Bài tập HTML câu 1–9: thẻ cơ bản, bảng, form, HTML5 layout. <code>HTML-CoBan/</code></p></div>
+        <div class="links"><a class="view" href="HTML-CoBan/">Xem trang</a><a class="src" href="https://github.com/thudoan-lab/UD-TMDT/tree/main/HTML-CoBan">Mã nguồn</a></div>
+      </li>
+      <li class="item new">
+        <div><h2>Chương 3 – CSS cơ bản (Lab 04)</h2><p>13 Exercise về selector, cascade, box model, background, font và đoạn văn. <code>CSS-CoBan/</code></p></div>
+        <div class="links"><a class="view" href="CSS-CoBan/">Xem trang</a><a class="src" href="https://github.com/thudoan-lab/UD-TMDT/tree/main/CSS-CoBan">Mã nguồn</a></div>
+      </li>
+    </ol>
+  </main>
+
+  <footer>© 2026 Đoàn Thị Anh Thư · Mỗi bài tập là một thư mục riêng trong repository <a href="https://github.com/thudoan-lab/UD-TMDT">UD-TMDT</a></footer>
+</body>
+</html>

@@ -84,4 +84,29 @@ span.share{
   padding-right: 5px;
 }
 
-
+/* Bước 2: cỡ chữ cơ sở */
+body {
+   font-size: 100%;  /* khoảng 16px */
+}
+/* Bước 3: khai báo px cho trình duyệt cũ, rem cho trình duyệt mới */
+h1 {
+  font-size: 24px;   /* for older browsers */
+  font-size: 1.5rem;
+}
+h2 {
+  font-size: 18px;
+  font-size: 1.125rem;
+}
+h3 {
+  font-size: 16px;
+  font-size: 1rem;
+}
+p {
+  font-size: 16px;
+  font-size: 1rem;
+}
+/* Bước 4 */
+.first, figcaption, h3+p {
+  font-size: 14px;
+  font-size: .875rem;
+}

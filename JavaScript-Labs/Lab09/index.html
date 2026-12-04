@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 09 – JavaScript 2: DOM and Events | Đoàn Thị Anh Thư</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="../../">UD-TMDT</a> / <a href="../">JavaScript-Labs</a> / Lab09</p>
+      <h1>Lab 09 – JavaScript 2: DOM and Events</h1>
+      <p>Đoàn Thị Anh Thư · MSSV 88234020329 · Lớp 26C3INF50902701 · 8 Exercise</p>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="ex-table-wrap">
+        <table class="ex-table">
+          <thead>
+            <tr><th>Exercise</th><th>Nội dung đã thực hiện</th><th>Liên kết</th></tr>
+          </thead>
+          <tbody>
+            <tr class="group-row"><td colspan="3">Nhóm 1 · Document Object Model</td></tr>
+            <tr><td class="num">9.1</td><td><strong>Basic DOM Selection</strong> – <code>getElementById</code>, <code>innerHTML/innerText</code>, <code>getAttribute</code>, chọn theo tag/class, <code>querySelector(All)</code>, đổi class và style.</td><td class="actions"><a href="Exercise01/lab09-exercise01.html">Xem</a><a href="https://github.com/thudoan-lab/UD-TMDT/tree/main/JavaScript-Labs/Lab09/Exercise01" target="_blank" rel="noopener">Mã nguồn</a></td></tr>
+            <tr><td class="num">9.2</td><td><strong>DOM Family Relations</strong> – <code>firstChild</code>, <code>nextSibling</code>, <code>parentNode</code>; duyệt <code>childNodes</code>, tô màu các node phần tử (nodeType = 1).</td><td class="actions"><a href="Exercise02/lab09-exercise02.html">Xem</a><a href="https://github.com/thudoan-lab/UD-TMDT/tree/main/JavaScript-Labs/Lab09/Exercise02" target="_blank" rel="noopener">Mã nguồn</a></td></tr>
+            <tr><td class="num">9.3</td><td><strong>Modifying the DOM</strong> – <code>createTextNode</code>, <code>createElement</code>, <code>appendChild</code> và <code>removeChild</code>.</td><td class="actions"><a href="Exercise03/lab09-exercise03.html">Xem</a><a href="https://github.com/thudoan-lab/UD-TMDT/tree/main/JavaScript-Labs/Lab09/Exercise03" target="_blank" rel="noopener">Mã nguồn</a></td></tr>
+            <tr class="group-row"><td colspan="3">Nhóm 2 · Xử lý sự kiện</td></tr>
+            <tr><td class="num">9.4</td><td><strong>Simple Event Handling</strong> – Nút Hide/Show với transition và <code>setTimeout</code>; ảnh chuyển xám khi mouseover, trở lại khi mouseout.</td><td class="actions"><a href="Exercise04/lab09-exercise04.html">Xem</a><a href="https://github.com/thudoan-lab/UD-TMDT/tree/main/JavaScript-Labs/Lab09/Exercise04" target="_blank" rel="noopener">Mã nguồn</a></td></tr>
+            <tr><td class="num">9.5</td><td><strong>Responding to Load Events</strong> – Lỗi khi truy cập DOM quá sớm; sửa bằng <code>window.addEventListener("load", …)</code>.</td><td class="actions"><a href="Exercise05/lab09-exercise05.html">Xem</a><a href="https://github.com/thudoan-lab/UD-TMDT/tree/main/JavaScript-Labs/Lab09/Exercise05" target="_blank" rel="noopener">Mã nguồn</a></td></tr>
+            <tr><td class="num">9.6</td><td><strong>Debugging Events</strong> – Mouseover trên từng div báo <code>e.target.id</code>; đặt breakpoint trong DevTools để xem biến <code>e</code>.</td><td class="actions"><a href="Exercise06/lab09-exercise06.html">Xem</a><a href="https://github.com/thudoan-lab/UD-TMDT/tree/main/JavaScript-Labs/Lab09/Exercise06" target="_blank" rel="noopener">Mã nguồn</a></td></tr>
+            <tr class="group-row"><td colspan="3">Nhóm 3 · Form</td></tr>
+            <tr><td class="num">9.7</td><td><strong>Working with Forms</strong> – Đổi màu nền ô nhập khi <code>focus</code>, trả lại khi <code>blur</code>.</td><td class="actions"><a href="Exercise07/lab09-exercise07.html">Xem</a><a href="https://github.com/thudoan-lab/UD-TMDT/tree/main/JavaScript-Labs/Lab09/Exercise07" target="_blank" rel="noopener">Mã nguồn</a></td></tr>
+            <tr><td class="num">9.8</td><td><strong>Form Validation</strong> – Bắt sự kiện <code>submit</code>, tìm ô trống, <code>preventDefault()</code> và hiện lỗi trong <code>div#errors</code>.</td><td class="actions"><a href="Exercise08/lab09-exercise08.html">Xem</a><a href="https://github.com/thudoan-lab/UD-TMDT/tree/main/JavaScript-Labs/Lab09/Exercise08" target="_blank" rel="noopener">Mã nguồn</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Các bài 9.2, 9.6 cần mở DevTools (F12) để xem Console và đặt breakpoint. Bài 9.5, 9.6 dùng chung trang mẫu <code>lab09-walkthrough05.html</code>.</p>
+      <p class="all-link"><a class="btn" href="../">← Về trang chủ JavaScript-Labs</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><span>© 2026 Đoàn Thị Anh Thư</span><span><a href="../../">Tất cả bài tập học phần</a></span></div>
+  </footer>
+</body>
+</html>

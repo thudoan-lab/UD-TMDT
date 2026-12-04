@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Calgary",
+    "country": "Canada"
+  },
+  {
+    "id": 2,
+    "name": "Banff",
+    "country": "Canada"
+  },
+  {
+    "id": 3,
+    "name": "Halifax",
+    "country": "Canada"
+  },
+  {
+    "id": 4,
+    "name": "Lunenburg",
+    "country": "Canada"
+  },
+  {
+    "id": 5,
+    "name": "Toronto",
+    "country": "Canada"
+  },
+  {
+    "id": 6,
+    "name": "Montreal",
+    "country": "Canada"
+  },
+  {
+    "id": 7,
+    "name": "Vancouver",
+    "country": "Canada"
+  },
+  {
+    "id": 8,
+    "name": "London",
+    "country": "United Kingdom"
+  },
+  {
+    "id": 9,
+    "name": "Battle",
+    "country": "United Kingdom"
+  },
+  {
+    "id": 10,
+    "name": "Paris",
+    "country": "France"
+  },
+  {
+    "id": 11,
+    "name": "Florence",
+    "country": "Italy"
+  },
+  {
+    "id": 12,
+    "name": "Rome",
+    "country": "Italy"
+  },
+  {
+    "id": 13,
+    "name": "Venice",
+    "country": "Italy"
+  },
+  {
+    "id": 14,
+    "name": "Athens",
+    "country": "Greece"
+  },
+  {
+    "id": 15,
+    "name": "Barcelona",
+    "country": "Spain"
+  },
+  {
+    "id": 16,
+    "name": "Berlin",
+    "country": "Germany"
+  },
+  {
+    "id": 17,
+    "name": "Budapest",
+    "country": "Hungary"
+  },
+  {
+    "id": 18,
+    "name": "New York",
+    "country": "United States"
+  },
+  {
+    "id": 19,
+    "name": "Ho Chi Minh City",
+    "country": "Vietnam"
+  },
+  {
+    "id": 20,
+    "name": "Hanoi",
+    "country": "Vietnam"
+  }
+]

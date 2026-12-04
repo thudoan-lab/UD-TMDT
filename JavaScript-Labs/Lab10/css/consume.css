@@ -1,0 +1,13 @@
+.animLoading {
+  display: flex;
+  align-items: left;
+  justify-content: left;    
+}
+
+.animLoading img {
+    max-width: 50%;
+}
+/* link quay ve danh sach Lab 10 (them vao) */
+.lab-nav { clear: both; margin: 1.5em 0; font-family: Arial, sans-serif; font-size: 14px; }
+.lab-nav a { color: #2f6fe0; }
+li.error { color: #c62828; }

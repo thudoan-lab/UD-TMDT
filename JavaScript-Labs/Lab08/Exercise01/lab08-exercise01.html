@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+   <title>Exercise 8.1 - Enabling/Disabling JavaScript</title>
+   <link rel="stylesheet" type="text/css" href="../css/lab08.css" />
+</head>
+<body>
+<header>
+  <h1>JavaScript Test</h1>
+</header>
+
+<!-- Exercise 8.1: trang kiem tra trinh duyet dang bat hay tat JavaScript
+     (thay cho trang examples.funwebdev.com/JavaScriptTest.php) -->
+<p id="status" class="js-off">You have JavaScript disabled</p>
+
+<script type="text/javascript">
+   var statusMsg = document.getElementById("status");
+   statusMsg.innerHTML = "You have JavaScript enabled";
+   statusMsg.className = "js-on";
+</script>
+
+<noscript><p>(Thẻ &lt;noscript&gt;: trình duyệt đang tắt JavaScript)</p></noscript>
+
+<p class="lab-nav"><a href="../">&larr; Danh sách Lab 08</a></p>
+</body>
+</html>

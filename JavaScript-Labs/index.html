@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio bài thực hành JavaScript – Lab 08, 09, 10 của Đoàn Thị Anh Thư, học phần Phát triển ứng dụng TMĐT (UEH).">
+  <title>JavaScript Labs – Lab 08, 09, 10 | Đoàn Thị Anh Thư</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top"><span class="brand-mark">JS</span>Anh Thư · JavaScript Labs</a>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#labs">Bài Lab</a>
+        <a href="#kien-thuc">Kiến thức</a>
+        <a href="#tu-danh-gia">Tự đánh giá</a>
+        <a href="../">Tất cả bài tập</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ 1. THÔNG TIN CÁ NHÂN ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="avatar">
+          <img src="images/avatar.jpg" alt="Ảnh đại diện của Đoàn Thị Anh Thư">
+        </div>
+        <div>
+          <p class="eyebrow">Chương 4 · JavaScript · Lab 08 – 10</p>
+          <h1>Đoàn Thị <span>Anh Thư</span></h1>
+          <p class="lead">Trang này ghi lại quá trình em làm quen với JavaScript: từ dòng <code>alert("Hello World!")</code> đầu tiên đến việc bắt sự kiện, kiểm tra form và lấy dữ liệu JSON bằng jQuery.</p>
+          <ul class="info-list">
+            <li><span class="label">Mã số sinh viên</span><strong>88234020329</strong></li>
+            <li><span class="label">Lớp học phần</span><strong>26C3INF50902701</strong></li>
+            <li><span class="label">Học phần</span><strong>Phát triển ứng dụng TMĐT</strong></li>
+            <li><span class="label">GitHub</span><strong><a href="https://github.com/thudoan-lab" target="_blank" rel="noopener">github.com/thudoan-lab</a></strong></li>
+          </ul>
+          <ul class="stats" aria-label="Thống kê">
+            <li><b data-count="3">3</b><span>bài Lab</span></li>
+            <li><b data-count="30">30</b><span>Exercise</span></li>
+            <li><b data-count="3">3</b><span>chủ đề: cú pháp · DOM · jQuery</span></li>
+          </ul>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#labs">Xem các bài Lab ↓</a>
+            <a class="btn btn-ghost" href="https://github.com/thudoan-lab/UD-TMDT/tree/main/JavaScript-Labs" target="_blank" rel="noopener">Mã nguồn trên GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. GIỚI THIỆU ============ -->
+    <section class="section" id="gioi-thieu">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Giới thiệu bài thực hành</span>
+          <h2>Vì sao phải học JavaScript sau HTML và CSS?</h2>
+        </div>
+        <div class="intro-grid">
+          <div>
+            <p>Ở các bài trước, em đã dùng HTML để dựng nội dung và CSS để trình bày. Nhưng một trang chỉ có HTML và CSS thì “đứng yên”: người dùng bấm nút không có gì xảy ra, nhập sai email cũng không ai báo. Ba bài Lab 08, 09, 10 giúp em thêm phần <em>hành vi</em> cho trang web bằng JavaScript.</p>
+            <p>Mục tiêu của em khi làm ba bài Lab là: nắm cú pháp cơ bản của ngôn ngữ (Lab 08), biết đọc và sửa trang web đang hiển thị thông qua DOM và sự kiện (Lab 09), rồi viết cùng chức năng đó ngắn gọn hơn với thư viện jQuery và lấy dữ liệu từ máy chủ bằng GET request (Lab 10). Đây đều là những việc mà một trang thương mại điện tử làm hằng ngày.</p>
+          </div>
+          <ul class="css-roles">
+            <li><strong>Tương tác</strong><span>Phản hồi ngay khi người dùng bấm, rê chuột, nhập liệu, không cần tải lại trang.</span></li>
+            <li><strong>Kiểm tra dữ liệu</strong><span>Báo lỗi form đăng ký, đặt hàng ngay trên trình duyệt trước khi gửi lên máy chủ.</span></li>
+            <li><strong>Nội dung động</strong><span>Tạo danh sách sản phẩm, giỏ hàng, kết quả tìm kiếm từ dữ liệu thay vì viết cứng trong HTML.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. DANH SÁCH LAB ============ -->
+    <section class="section section-alt" id="labs">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Kết quả thực hành</span>
+          <h2>Ba bài Lab và 30 Exercise</h2>
+          <p>Mỗi Lab có trang danh sách riêng; mỗi Exercise nằm trong thư mục <code>LabXX/ExerciseYY/</code> gồm file HTML và file JavaScript tương ứng.</p>
+        </div>
+
+        <div class="lab-grid">
+          <article class="group-card lab-card">
+            <div class="lab-no">08<small>12 Exercise</small></div>
+            <h3>JavaScript 1: Language Foundations</h3>
+            <p>Nhúng JavaScript vào trang, biến, String, Date, Math, mảng, hàm, đối tượng và Browser Console.</p>
+            <ul class="ex-links">
+              <li><a href="Lab08/Exercise02/lab08-exercise02.html"><span><b>8.2</b>Embedded JavaScript</span></a></li>
+              <li><a href="Lab08/Exercise07/lab08-exercise07.html"><span><b>8.7</b>Arrays – lịch tháng</span></a></li>
+              <li><a href="Lab08/Exercise10/lab08-exercise10.html"><span><b>8.10</b>Creating Objects</span></a></li>
+            </ul>
+            <a class="btn" href="Lab08/">Vào Lab 08 →</a>
+          </article>
+
+          <article class="group-card lab-card">
+            <div class="lab-no">09<small>8 Exercise</small></div>
+            <h3>JavaScript 2: DOM and Events</h3>
+            <p>Chọn và sửa phần tử qua DOM, tạo/xóa node, xử lý click, mouseover, load, focus/blur và kiểm tra form.</p>
+            <ul class="ex-links">
+              <li><a href="Lab09/Exercise01/lab09-exercise01.html"><span><b>9.1</b>Basic DOM Selection</span></a></li>
+              <li><a href="Lab09/Exercise04/lab09-exercise04.html"><span><b>9.4</b>Simple Event Handling</span></a></li>
+              <li><a href="Lab09/Exercise08/lab09-exercise08.html"><span><b>9.8</b>Form Validation</span></a></li>
+            </ul>
+            <a class="btn" href="Lab09/">Vào Lab 09 →</a>
+          </article>
+
+          <article class="group-card lab-card">
+            <div class="lab-no">10<small>10 Exercise</small></div>
+            <h3>JavaScript 3: jQuery</h3>
+            <p>Cài jQuery, selector, sự kiện, chèn phần tử, hiệu ứng fade/slide/animate, GET request và jqXHR.</p>
+            <ul class="ex-links">
+              <li><a href="Lab10/Exercise06/lab10-exercise06.html"><span><b>10.6</b>Simple jQuery Animation</span></a></li>
+              <li><a href="Lab10/Exercise07/lab10-exercise07.html"><span><b>10.7</b>Popup xem ảnh lớn</span></a></li>
+              <li><a href="Lab10/Exercise10/lab10-exercise10.html"><span><b>10.10</b>jqXHR Handling</span></a></li>
+            </ul>
+            <a class="btn" href="Lab10/">Vào Lab 10 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. KIẾN THỨC ĐÃ HỌC ============ -->
+    <section class="section" id="kien-thuc">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Kiến thức &amp; kỹ năng</span>
+          <h2>Những điều em rút ra qua từng Lab</h2>
+        </div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab-btn" role="tab" aria-selected="true" aria-controls="tab-08" id="t-08">Lab 08 · Nền tảng</button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-09" id="t-09">Lab 09 · DOM &amp; Events</button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-10" id="t-10">Lab 10 · jQuery</button>
+        </div>
+
+        <div class="tab-panel skills-grid" id="tab-08" role="tabpanel" aria-labelledby="t-08">
+          <div class="skill">
+            <div class="icon">&lt;s&gt;</div>
+            <h3>Đặt script ở đâu</h3>
+            <p>Script nhúng trong <code>&lt;head&gt;</code> chạy trước khi trang hiện ra (alert chặn cả trang). File <code>.js</code> riêng gọn và dùng lại được; <code>&lt;noscript&gt;</code> để báo khi người dùng tắt JavaScript.</p>
+          </div>
+          <div class="skill">
+            <div class="icon">==</div>
+            <h3>Kiểu dữ liệu và so sánh</h3>
+            <p><code>new String("Test")</code> là object, còn <code>"Test"</code> là chuỗi, nên <code>===</code> cho kết quả khác <code>==</code>. Em cũng dùng Date, Math và mảng với <code>push()</code>, <code>unshift()</code>, vòng lặp để vẽ bảng lịch.</p>
+          </div>
+          <div class="skill">
+            <div class="icon">f( )</div>
+            <h3>Hàm và đối tượng</h3>
+            <p>Hàm có tham số, giá trị trả về, có thể gán vào biến hoặc truyền làm tham số. Đối tượng tạo bằng literal hoặc constructor, duyệt thuộc tính bằng <code>for...in</code>. Quên <code>var</code> sẽ vô tình tạo biến toàn cục.</p>
+          </div>
+        </div>
+
+        <div class="tab-panel skills-grid" id="tab-09" role="tabpanel" aria-labelledby="t-09" hidden>
+          <div class="skill">
+            <div class="icon">#id</div>
+            <h3>Chọn phần tử qua DOM</h3>
+            <p><code>getElementById</code>, <code>getElementsByTagName/ClassName</code>, <code>querySelector(All)</code>. Phân biệt <code>innerHTML</code> (giữ thẻ) và <code>innerText</code> (chỉ chữ), đọc/ghi thuộc tính và style.</p>
+          </div>
+          <div class="skill">
+            <div class="icon">+/−</div>
+            <h3>Cây DOM và thay đổi nó</h3>
+            <p>Khoảng trắng cũng là một node văn bản nên <code>firstChild</code> không phải lúc nào cũng là thẻ. Em tạo node bằng <code>createElement</code>, <code>appendChild</code> và xóa bằng <code>removeChild</code>.</p>
+          </div>
+          <div class="skill">
+            <div class="icon">on</div>
+            <h3>Sự kiện và form</h3>
+            <p><code>addEventListener</code> cho click, mouseover/out, focus/blur, submit. Script trong head phải chờ sự kiện <code>load</code>. Kiểm tra ô trống, chặn gửi bằng <code>preventDefault()</code> và hiện lỗi ngay trên trang. Dùng breakpoint trong DevTools để xem biến <code>e</code>.</p>
+          </div>
+        </div>
+
+        <div class="tab-panel skills-grid" id="tab-10" role="tabpanel" aria-labelledby="t-10" hidden>
+          <div class="skill">
+            <div class="icon">$( )</div>
+            <h3>jQuery và selector</h3>
+            <p>Tải jQuery từ CDN, có bản dự phòng trong repository. <code>$()</code> luôn trả về một tập phần tử nên <code>css()</code>, <code>addClass()</code> áp cho tất cả mà không cần vòng lặp; có cả selector nâng cao như <code>:password</code>, <code>:nth-child(4n)</code>, <code>:contains()</code>.</p>
+          </div>
+          <div class="skill">
+            <div class="icon">fx</div>
+            <h3>Sự kiện, DOM và hiệu ứng</h3>
+            <p><code>on()</code>/<code>off()</code>, nối chuỗi nhiều handler, <code>$(function(){})</code> thay cho sự kiện load. Chèn phần tử bằng <code>after</code>, <code>prepend</code>, <code>insertBefore</code>… và tạo hiệu ứng <code>fadeToggle</code>, <code>slideToggle</code>, <code>animate()</code> nối tiếp.</p>
+          </div>
+          <div class="skill">
+            <div class="icon">GET</div>
+            <h3>Lấy dữ liệu bất đồng bộ</h3>
+            <p><code>$.get()</code> lấy danh sách thành phố dạng JSON rồi dựng <code>&lt;li&gt;</code> bằng <code>$.each()</code>. Đối tượng jqXHR cho phép tách xử lý thành công <code>done()</code>, lỗi <code>fail()</code> và luôn chạy <code>always()</code> để tắt biểu tượng loading.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. TỰ ĐÁNH GIÁ ============ -->
+    <section class="section section-alt" id="tu-danh-gia">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Tự đánh giá</span>
+          <h2>Sau khi hoàn thành ba bài Lab</h2>
+        </div>
+        <div class="reflection-grid">
+          <blockquote class="reflection">
+            <p id="reflection-text">Qua ba bài Lab, em nắm được cách JavaScript làm việc với trang web: biến, hàm, đối tượng, rồi dùng DOM và sự kiện để thay đổi nội dung theo thao tác của người dùng. Lab 09 hữu ích nhất vì em hiểu điều gì xảy ra phía sau một nút bấm hay một form đăng ký. Lab 08 khó nhất ở phần truyền hàm làm tham số và phạm vi biến, em phải chạy thử nhiều lần trong Console mới hiểu. Với website thương mại điện tử, em có thể kiểm tra form đăng ký, cập nhật tổng tiền giỏ hàng, hiện ảnh lớn khi rê chuột vào sản phẩm và tải danh sách sản phẩm bằng GET request. Em cần luyện thêm JavaScript hiện đại (let/const, fetch), gỡ lỗi bằng DevTools và tổ chức code gọn hơn.</p>
+            <footer>— Đoàn Thị Anh Thư <span class="word-count" id="word-count"></span></footer>
+          </blockquote>
+          <ul class="ecom-list">
+            <li><span class="tag">Form</span><span>Kiểm tra ô trống, định dạng email, mật khẩu nhập lại khi đăng ký, đặt hàng (Ex 9.7, 9.8, 10.3).</span></li>
+            <li><span class="tag">Giỏ hàng</span><span>Hàm tính thuế, tổng tiền, đối tượng đơn hàng có <code>total()</code> (Ex 8.9, 8.10).</span></li>
+            <li><span class="tag">Sản phẩm</span><span>Tạo danh sách sản phẩm, bài viết, phân trang từ mảng dữ liệu (Ex 8.11, 8.12).</span></li>
+            <li><span class="tag">Hiệu ứng</span><span>Ảnh xám khi rê chuột, popup xem ảnh lớn, ẩn/hiện mô tả (Ex 9.4, 10.6, 10.7).</span></li>
+            <li><span class="tag">Dữ liệu</span><span>Lấy danh sách từ máy chủ bằng <code>$.get()</code>, báo lỗi khi tải thất bại (Ex 10.9, 10.10).</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2026 Đoàn Thị Anh Thư · MSSV 88234020329 · Lớp 26C3INF50902701</span>
+      <span><a href="../">← Tất cả bài tập học phần</a> · <a href="https://github.com/thudoan-lab/UD-TMDT" target="_blank" rel="noopener">Repository</a></span>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Lên đầu trang">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

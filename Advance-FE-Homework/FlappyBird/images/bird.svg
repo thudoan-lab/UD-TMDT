@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 64" width="84" height="64">
+  <!-- Chim "Cà Phê": thân nâu hạt cà phê, khăn xanh lá UEH, mỏ cam -->
+  <ellipse cx="40" cy="36" rx="30" ry="24" fill="#6b3f22"/>
+  <path d="M18 34 C30 28 46 44 64 36" stroke="#3d2414" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <ellipse cx="44" cy="44" rx="18" ry="11" fill="#c08a5b"/>
+  <path d="M12 30 Q-2 22 4 40 Q12 44 20 38 Z" fill="#4a2c1a"/>
+  <path d="M22 40 Q14 54 30 52 Q36 46 32 40 Z" fill="#8a5631"/>
+  <rect x="22" y="18" width="34" height="8" rx="4" fill="#2f5d50" transform="rotate(-8 39 22)"/>
+  <path d="M26 22 L18 12 L30 18 Z" fill="#2f5d50"/>
+  <circle cx="56" cy="28" r="9" fill="#fff"/><circle cx="59" cy="28" r="4.5" fill="#1d0f07"/><circle cx="60.5" cy="26.5" r="1.5" fill="#fff"/>
+  <path d="M66 34 L82 38 L66 44 Z" fill="#f08c2e"/><path d="M66 39 L80 38.5" stroke="#b85f12" stroke-width="1.5"/>
+</svg>

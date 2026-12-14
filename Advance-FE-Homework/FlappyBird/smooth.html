@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flappy Bird "Cà Phê" – bản mượt (nâng cao) | Đoàn Thị Anh Thư</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    #container::after { /* mặt đất */
+      content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 18px; z-index: 4;
+      background: repeating-linear-gradient(-45deg, #8a5631 0 12px, #6b3f22 12px 24px); border-top: 3px solid #3d2414;
+    }
+    #bird { will-change: transform; }
+    .pole { will-change: transform; }
+  </style>
+</head>
+<body>
+  <h1>Flappy Bird “Cà Phê” – bản mượt</h1>
+  <p class="sub">Nhấn <b>↓</b> để vỗ cánh · <b>P</b> tạm dừng · chạm màn hình trên điện thoại · <a href="index.html">← bản cơ bản</a></p>
+
+  <div id="container">
+    <div id="level" class="hud">Level <span>1</span></div>
+    <div id="score" class="hud">Điểm: <span>0</span></div>
+    <div id="best" class="hud">Kỷ lục: <span>0</span></div>
+    <div id="bird"></div>
+
+    <div id="start" class="overlay">
+      <h2>Chim Cà Phê</h2>
+      <p>Mỗi lần nhấn <kbd>↓</kbd> chim vỗ cánh một lần. Vượt ống tre để ghi điểm: 5 / 20 / 40 điểm lên Level 2 / 3 / 4, 50 điểm là thắng.</p>
+      <button id="play_btn" class="btn">Chơi</button>
+    </div>
+    <div id="paused" class="overlay" style="display:none"><h2>Tạm dừng</h2><p>Nhấn <kbd>P</kbd> để chơi tiếp</p></div>
+    <div id="game_over" class="overlay" style="display:none">
+      <h2>Game over</h2>
+      <p>Điểm: <b id="over-score">0</b> · Level <b id="over-level">1</b> · Kỷ lục <b id="over-best">0</b></p>
+      <button class="btn restart">Chơi lại (Enter)</button>
+    </div>
+    <div id="win" class="overlay win" style="display:none">
+      <h2>🏆 Chiến thắng!</h2>
+      <p>Bạn đã đạt 50 điểm và vượt qua cả 4 Level.</p>
+      <button class="btn restart">Chơi lại (Enter)</button>
+    </div>
+  </div>
+
+  <div class="help">
+    <b>Cải tiến so với bản cơ bản:</b> requestAnimationFrame + delta time thay cho setInterval; vật lý vận tốc/trọng lực; mỗi lần nhấn là một cú vỗ cánh; hitbox thu nhỏ 7px; chạm mép trên không thua; nhiều cặp ống cách đều, khe hở giảm dần theo Level; tạm dừng; lưu kỷ lục bằng localStorage; âm thanh Web Audio; hỗ trợ chạm trên điện thoại. Interval mỗi Level (40/30/25/20 ms) vẫn quyết định tốc độ ống.
+  </div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/smooth.js"></script>
+</body>
+</html>

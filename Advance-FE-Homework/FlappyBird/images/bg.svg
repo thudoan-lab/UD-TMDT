@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" preserveAspectRatio="xMidYMax slice">
+  <!-- Bầu trời và đồi chè Đà Lạt -->
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3f4"/><stop offset="1" stop-color="#fbe8c8"/></linearGradient></defs>
+  <rect width="600" height="420" fill="url(#sky)"/>
+  <circle cx="480" cy="80" r="34" fill="#ffd77a"/>
+  <g fill="#fff" opacity=".85"><ellipse cx="110" cy="70" rx="46" ry="16"/><ellipse cx="140" cy="60" rx="30" ry="16"/><ellipse cx="330" cy="110" rx="40" ry="13"/><ellipse cx="355" cy="102" rx="24" ry="12"/></g>
+  <path d="M0 300 Q120 230 240 290 T480 280 T600 270 L600 420 L0 420 Z" fill="#9cc98a"/>
+  <path d="M0 340 Q150 290 300 340 T600 330 L600 420 L0 420 Z" fill="#6fae63"/>
+  <g stroke="#5a9a50" stroke-width="3" fill="none" opacity=".6"><path d="M20 370 Q150 340 290 372"/><path d="M320 372 Q460 345 590 368"/><path d="M40 395 Q170 370 300 398"/></g>
+  <g fill="#3f6f3a"><path d="M60 300 l12 -50 l12 50 z"/><path d="M520 285 l10 -44 l10 44 z"/><path d="M545 290 l9 -36 l9 36 z"/></g>
+</svg>

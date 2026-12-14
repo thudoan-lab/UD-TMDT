@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 120" width="64" height="120" preserveAspectRatio="none">
+  <!-- Ống tre Đà Lạt (lặp theo chiều dọc) -->
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#3f7a3a"/><stop offset=".35" stop-color="#8cc46a"/><stop offset=".6" stop-color="#5f9d4b"/><stop offset="1" stop-color="#2d5a2a"/></linearGradient></defs>
+  <rect width="64" height="120" fill="url(#g)"/>
+  <rect y="0" width="64" height="7" fill="#2d5a2a"/><rect y="7" width="64" height="3" fill="#a9d98a" opacity=".7"/>
+  <path d="M16 30 q6 -10 10 0" stroke="#2d5a2a" stroke-width="2" fill="none" opacity=".5"/>
+  <path d="M40 80 q5 -8 9 0" stroke="#2d5a2a" stroke-width="2" fill="none" opacity=".5"/>
+</svg>

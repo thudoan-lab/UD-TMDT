@@ -1,0 +1,146 @@
+/* Thư Roastery – CSS bổ sung cho Bootstrap 3 */
+body { background: #faf7f2; color: #2b1b10; font-family: "Helvetica Neue", Arial, sans-serif; padding-bottom: 40px; }
+a { color: #2f5d50; }
+a:hover, a:focus { color: #1d3d34; }
+
+/* ---------- Navbar ---------- */
+.navbar-default { background: #fff; border-color: #eadfce; border-radius: 0; margin-bottom: 0; }
+.navbar-brand { padding: 8px 15px; }
+.navbar-brand img { height: 34px; }
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover { background: #f3ece1; color: #2b1b10; }
+.navbar .badge { background: #b0533c; margin-left: 4px; }
+.navbar .glyphicon-shopping-cart { font-size: 17px; }
+.mobile-search { margin: 9px 0 0; width: calc(100% - 140px); }
+.mobile-search .form-control { height: 34px; }
+
+/* ---------- Carousel ---------- */
+.carousel { margin: 20px 0; border-radius: 6px; overflow: hidden; }
+.carousel .item img { width: 100%; }
+
+/* ---------- Danh mục ---------- */
+.sidebar h3 { margin-top: 0; font-size: 20px; }
+.list-group-item.active, .list-group-item.active:hover, .list-group-item.active:focus { background: #2f5d50; border-color: #2f5d50; }
+.list-group-item .badge { background: #c8b8a2; }
+.perks { background: #fff; border: 1px solid #eadfce; border-radius: 4px; padding: 12px 14px; font-size: 13px; color: #6b5444; }
+.perks p { margin: 0 0 6px; }
+.perks .glyphicon { color: #2f5d50; margin-right: 6px; }
+
+/* ---------- Thẻ sản phẩm ---------- */
+.section-title { margin: 0 0 14px; font-size: 20px; }
+.thumbnail.product { position: relative; padding: 0; border-color: #eadfce; transition: box-shadow .25s, transform .25s; }
+.thumbnail.product:hover { box-shadow: 0 10px 24px rgba(43, 27, 16, .12); transform: translateY(-3px); }
+.product-img { position: relative; display: block; overflow: hidden; }
+.product-img img { width: 100%; transition: transform .4s ease; }
+.thumbnail.product:hover .product-img img { transform: scale(1.04); }
+
+/* % giảm giá góc trên bên trái – hình ruy-băng như Tiki */
+.badge-discount {
+  position: absolute; top: 10px; left: 12px; z-index: 2;
+  width: 44px; text-align: center;
+  background: #ee2624; color: #fff; font-size: 13px; font-weight: bold;
+  padding: 6px 0 2px; line-height: 1.2;
+}
+.badge-discount::after {          /* đuôi tam giác bên dưới */
+  content: ""; position: absolute; left: 0; top: 100%; width: 0; height: 0;
+  border-left: 22px solid transparent; border-right: 22px solid transparent; border-top: 8px solid #ee2624;
+}
+
+/* New / Best seller góc trên bên phải */
+.badge-tag {
+  position: absolute; top: 12px; right: 12px; z-index: 2;
+  color: #fff; font-size: 12px; font-weight: bold; padding: 4px 12px; letter-spacing: .03em;
+}
+.badge-new { background: #ee2624; }
+.badge-best { background: #c8902f; }
+
+.add-to-cart { position: relative; height: 0; text-align: center; }
+.add-to-cart a {
+  position: relative; top: -17px; z-index: 3; font-size: 30px; color: #2f5d50; background: #fff; border-radius: 50%;
+  text-decoration: none; transition: transform .2s, color .2s;
+}
+.add-to-cart a:hover { transform: scale(1.15) rotate(90deg); color: #b0533c; }
+
+.product .caption { padding: 14px 14px 12px; }
+.product .name { font-size: 15px; margin: 4px 0 6px; min-height: 18px; }
+.product .price { font-size: 18px; font-weight: bold; color: #2b1b10; margin: 0 0 6px; }
+.product .price small del { color: #9b8a7c; font-weight: normal; font-size: 13px; }
+.product .desc { font-size: 12.5px; color: #6b5444; height: 54px; overflow: hidden; }
+.ratings { font-size: 12px; min-height: 22px; }
+.ratings a { line-height: 22px; }
+
+/* star-rating hiển thị gọn trong thẻ */
+.rating-container .rating-stars { line-height: 1; }
+.ratings .rating-xs { font-size: 1.1em; }
+.rating-container.rating-xs .krajee-icon { width: 15px; height: 15px; }
+
+/* ---------- Trạng thái kho: Bootstrap progress ---------- */
+.stock { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+.stock .progress {
+  position: relative; flex: 0 0 58%; height: 18px; margin: 0;
+  border-radius: 9px; background: #ffd0b5; box-shadow: none;
+}
+.stock .progress-bar { border-radius: 9px; box-shadow: none; }
+.progress-bar-sold { background: #ff8a3d; }
+.progress-bar-hot { background: #ff5f1f; }
+.stock .progress-label {
+  position: absolute; left: 0; right: 0; top: 0; line-height: 18px;
+  text-align: center; font-size: 11px; font-weight: bold; color: #fff; text-shadow: 0 0 2px rgba(0,0,0,.25);
+}
+.stock .countdown { font-size: 11.5px; color: #6b5444; white-space: nowrap; }
+
+/* ---------- Trang chi tiết ---------- */
+.detail.thumbnail { padding: 18px; border-color: #eadfce; }
+.xzoom-container { position: relative; }
+.xzoom-container .badge-discount { top: 12px; left: 12px; }
+.xzoom-container .badge-tag { top: 14px; right: 14px; }
+.xzoom { width: 100%; border: 1px solid #eadfce; box-shadow: none; }
+.xzoom-thumbs { margin-top: 10px; }
+.xzoom-thumbs .row { margin: 0 -5px; }
+.xzoom-thumbs .col-xs-3 { padding: 0 5px; }
+.xzoom-gallery { width: 100%; border: 2px solid #eadfce; border-radius: 4px; cursor: pointer; }
+.xactive { border-color: #2f5d50 !important; box-shadow: none !important; }
+.xzoom-source img, .xzoom-preview img, .xzoom-lens img { display: block; max-width: none; max-height: none; }
+.xzoom-preview { border: 1px solid #eadfce; background: #fff; box-shadow: 0 8px 24px rgba(0,0,0,.15); }
+.zoom-hint { margin: 8px 0 0; font-size: 12px; color: #9b8a7c; }
+.detail h3.name { margin-top: 0; }
+.detail .price { font-size: 26px; color: #ee2624; }
+.detail .price small del { font-size: 15px; color: #9b8a7c; }
+#buy-form label { width: 90px; }
+.detail .btn-group .btn.active { background: #2f5d50; color: #fff; border-color: #2f5d50; }
+.detail .stock .progress { flex-basis: 45%; }
+.detail .meta { color: #6b5444; font-size: 13px; }
+.review-box { border-top: 1px solid #eadfce; margin-top: 18px; padding-top: 14px; }
+.well { background: #f3ece1; border-color: #eadfce; box-shadow: none; }
+.comment { border-top: 1px solid #eee5d8; padding: 12px 0 2px; }
+.comment .who { font-weight: bold; margin-left: 6px; }
+.comment .rating-container { display: inline-block; vertical-align: middle; }
+#review-form { display: none; margin-top: 12px; text-align: left; }
+
+/* ---------- Trang trạng thái đơn hàng ---------- */
+.order.thumbnail { padding: 10px 6px; margin-bottom: 12px; border-color: #eadfce; }
+.order .row { display: flex; align-items: center; }
+.order img { border-radius: 3px; }
+.order .btn { min-width: 92px; }
+.order-head { font-size: 12px; color: #9b8a7c; text-transform: uppercase; letter-spacing: .05em; padding: 0 6px 6px; }
+
+/* ---------- Toast thêm vào giỏ ---------- */
+.toast-msg {
+  position: fixed; right: 20px; bottom: 20px; z-index: 2000; background: #2b1b10; color: #fff;
+  padding: 12px 18px; border-radius: 6px; opacity: 0; transform: translateY(20px); transition: all .3s;
+}
+.toast-msg.show { opacity: 1; transform: none; }
+.site-footer { border-top: 1px solid #eadfce; margin-top: 30px; padding-top: 16px; font-size: 13px; color: #6b5444; }
+
+@media (max-width: 767px) {
+  .order .row { flex-wrap: wrap; }
+  .stock .progress { flex-basis: 55%; }
+}
+
+/* chữ trên thanh "Đã bán N" dùng màu đậm để đọc rõ khi thanh còn ngắn */
+.stock .progress-bar-sold + .progress-label { color: #a8471b; text-shadow: none; }
+/* sao + tên người đánh giá trên cùng một dòng */
+.c-stars { display: inline-block; vertical-align: middle; }
+.c-stars .rating-container { display: inline-block; }
+.comment .who { vertical-align: middle; }
+.comment p { margin-bottom: 6px; }

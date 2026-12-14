@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flappy Bird "Cà Phê" – bản cơ bản | Đoàn Thị Anh Thư</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* bản cơ bản: 1 cặp ống như bài hướng dẫn */
+    #pole_1, #pole_2 { height: 150px; }
+  </style>
+</head>
+<body>
+  <h1>Flappy Bird “Cà Phê” – bản cơ bản</h1>
+  <p class="sub">Giữ phím <b>↓ (Arrow Down)</b> để bay lên · <a href="smooth.html">Chơi bản mượt (nâng cao) →</a></p>
+
+  <div id="container">
+    <div id="level" class="hud">Level <span>1</span></div>
+    <div id="score" class="hud">Điểm: <span>0</span></div>
+    <div id="bird"></div>
+    <div id="pole_1" class="pole top"></div>
+    <div id="pole_2" class="pole bottom"></div>
+
+    <div id="start" class="overlay">
+      <h2>Chim Cà Phê</h2>
+      <p>Giữ <kbd>↓</kbd> để bay lên, thả ra để rơi xuống. Đạt 5 / 20 / 40 điểm để lên Level 2 / 3 / 4, đạt 50 điểm là chiến thắng.</p>
+      <button id="play_btn" class="btn">Chơi</button>
+    </div>
+    <div id="game_over" class="overlay" style="display:none">
+      <h2>Game over</h2>
+      <p>Điểm: <b id="over-score">0</b> · Level <b id="over-level">1</b></p>
+      <button class="btn restart">Chơi lại</button>
+    </div>
+    <div id="win" class="overlay win" style="display:none">
+      <h2>🏆 Chiến thắng!</h2>
+      <p>Bạn đã đạt 50 điểm và vượt qua cả 4 Level.</p>
+      <button class="btn restart">Chơi lại</button>
+    </div>
+  </div>
+
+  <div class="help">
+    <table>
+      <tr><th>Level</th><th>1</th><th>2</th><th>3</th><th>4</th><th>Thắng</th></tr>
+      <tr><td>Điểm</td><td>0–4</td><td>5–19</td><td>20–39</td><td>40–49</td><td>50</td></tr>
+      <tr><td>Interval (ms)</td><td>40</td><td>30</td><td>25</td><td>20</td><td>dừng game</td></tr>
+    </table>
+  </div>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advance FE Homework – Chương 6 | Đoàn Thị Anh Thư</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#172438; --paper:#f7f6f2; --sage:#9baa91; --line:#e2e0d8; --muted:#5d6675; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Be Vietnam Pro", system-ui, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.6; }
+    .container { width: min(1000px, 100% - 2.5rem); margin-inline: auto; }
+    header { padding: 3rem 0 2.6rem; background: var(--ink); color: #fff; }
+    .kicker { margin: 0; color: var(--sage); font-size: .8rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+    header h1 { margin: .4rem 0 .5rem; font-size: clamp(1.7rem, 4vw, 2.5rem); line-height: 1.15; }
+    header p { margin: 0; color: #c9d4df; }
+    header a { color: #fff; }
+    main { padding: 2.4rem 0 3rem; }
+    h2 { font-size: 1.25rem; margin: 2rem 0 .8rem; }
+    h2:first-child { margin-top: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 1.3rem 1.4rem; transition: transform .2s, box-shadow .2s; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(23,36,56,.1); }
+    .card h3 { margin: 0 0 .3rem; font-size: 1.05rem; }
+    .card p { margin: 0 0 .9rem; color: var(--muted); font-size: .92rem; }
+    .card ul { margin: 0 0 .9rem; padding-left: 1.1rem; color: var(--muted); font-size: .9rem; }
+    .links { display: flex; flex-wrap: wrap; gap: .45rem; }
+    .links a { padding: .45rem .9rem; border-radius: 999px; font-size: .86rem; font-weight: 600; text-decoration: none; background: var(--ink); color: #fff; }
+    .links a.src { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+    footer { padding: 1.5rem 0; color: var(--muted); font-size: .88rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <p class="kicker">UEH · Phát triển ứng dụng TMĐT · Chương 6</p>
+      <h1>Advance FE Homework – bài tập cá nhân Chương 6</h1>
+      <p>Đoàn Thị Anh Thư · MSSV 88234020329 · Lớp 26C3INF50902701 · <a href="../">Tất cả bài tập</a></p>
+    </div>
+  </header>
+  <main class="container">
+    <h2>Nhóm 1 – Bài LAB (Lab 07 Advanced CSS: Layout)</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>CSS nâng cao – 19 Exercise</h3>
+        <p>Document flow, positioning, z-index, float/clear, bố cục nhiều cột, media queries, viewport, transforms, transitions, filters, animations, Bootstrap grid.</p>
+        <div class="links"><a href="../CSS-NangCao/">Trang chủ CSS-NangCao</a><a class="src" href="../CSS-NangCao/Lab07/">Danh sách Exercise</a></div>
+      </div>
+    </div>
+
+    <h2>Nhóm 2 – Áp dụng vào tình huống thực tế</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1. Hoàn thiện bài e-commerce</h3>
+        <p>Cửa hàng cà phê rang xay <b>Thư Roastery</b> làm bằng Bootstrap 3.</p>
+        <ul>
+          <li>xZoom: chọn ảnh và phóng to ảnh sản phẩm</li>
+          <li>Progress: trạng thái kho “Đã bán / Sắp bán hết”</li>
+          <li>% giảm giá ở góc trái, New/Best seller ở góc phải</li>
+          <li>bootstrap-star-rating thay toàn bộ glyphicon-star</li>
+        </ul>
+        <div class="links"><a href="Ecommerce/ecommerce.html">Trang chủ shop</a><a href="Ecommerce/ecommerce-detail.html?id=robusta-bmt">Chi tiết</a><a href="Ecommerce/ecommerce-status.html">Đơn hàng</a></div>
+      </div>
+      <div class="card">
+        <h3>2. jQuery cho trang LMS-UEH</h3>
+        <p>Script dán vào Console của trang môn học: in ra bài nộp thứ 5; liệt kê mọi chủ đề, cho biết chủ đề có bài tập không và deadline là ngày nào.</p>
+        <div class="links"><a href="jQuery-LMS/lms-demo.html">Chạy thử trên trang mô phỏng</a><a class="src" href="jQuery-LMS/lms-script.js">lms-script.js</a></div>
+      </div>
+      <div class="card">
+        <h3>3. Hoàn thiện game Flappy Bird</h3>
+        <p>Chim “Cà Phê” và ống tre tự vẽ; Level ở góc trái (5/20/40 điểm, thắng ở 50); Interval 40/30/25/20; điều khiển bằng phím ↓.</p>
+        <div class="links"><a href="FlappyBird/index.html">Bản cơ bản</a><a href="FlappyBird/smooth.html">Bản mượt (nâng cao)</a></div>
+      </div>
+    </div>
+
+    <h2>Nhóm 3 – Game</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Flexbox Froggy · Grid Garden · CodeCombat</h3>
+        <p>Ảnh chụp từng level và đáp án nằm trong file Word nộp kèm. Bài tập 1 trên lớp vẫn ở thư mục riêng <a href="../Advance-FE/">Advance-FE</a>.</p>
+      </div>
+    </div>
+  </main>
+  <footer>© 2026 Đoàn Thị Anh Thư · <a href="https://github.com/thudoan-lab/UD-TMDT/tree/main/Advance-FE-Homework">Mã nguồn</a></footer>
+</body>
+</html>

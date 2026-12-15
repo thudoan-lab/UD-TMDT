@@ -1,6 +1,6 @@
 # AniLib – ASP.NET Core MVC (.NET 10)
 
-**Sinh viên:** Đoàn Thị Anh Thư – MSSV 88234020329
+**Sinh viên:** Đoàn Thị Anh Thư – MSSV 88234020329  
 **Học phần:** Phát triển ứng dụng TMĐT – 26C3INF50902701
 
 ## Mục tiêu

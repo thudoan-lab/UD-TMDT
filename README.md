@@ -24,7 +24,8 @@ Mỗi bài tập là một thư mục riêng, có `index.html` và `README.md` c
 | 6 | [`JavaScript-Labs/`](JavaScript-Labs/) | Chương 4 – JavaScript Lab 08, 09, 10 | https://thudoan-lab.github.io/UD-TMDT/JavaScript-Labs/ |
 | 7 | [`CSS-NangCao/`](CSS-NangCao/) | Chương 5 – CSS nâng cao, Lab 07 (19 Exercise) | https://thudoan-lab.github.io/UD-TMDT/CSS-NangCao/ |
 | 8 | [`Advance-FE/`](Advance-FE/) | Chương 6 – Advance FE, bài tập trên lớp | https://thudoan-lab.github.io/UD-TMDT/Advance-FE/ |
-| 9 | [`Advance-FE-Homework/`](Advance-FE-Homework/) | Chương 6 – Advance FE, bài tập cá nhân: e-commerce, jQuery LMS, Flappy Bird | https://thudoan-lab.github.io/UD-TMDT/Advance-FE-Homework/ |
+| 9 | [`Advance-FE-2/`](Advance-FE-2/) | Chương 6 – Advance FE, bài tập trên lớp 2: media query, Flexbox, Bootstrap Grid | https://thudoan-lab.github.io/UD-TMDT/Advance-FE-2/ |
+| 10 | [`Advance-FE-Homework/`](Advance-FE-Homework/) | Chương 6 – Advance FE, bài tập cá nhân: e-commerce, jQuery LMS, Flappy Bird | https://thudoan-lab.github.io/UD-TMDT/Advance-FE-Homework/ |
 
 ## Ghi chú về việc gộp repository
 

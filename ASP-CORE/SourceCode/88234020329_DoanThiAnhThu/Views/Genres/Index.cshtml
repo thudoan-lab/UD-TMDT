@@ -1,0 +1,42 @@
+@model IEnumerable<_88234020329_DoanThiAnhThu.Models.Genre>
+
+@{
+    ViewData["Title"] = "Thể loại";
+}
+
+<div class="container">
+    <div class="page-head">
+        <div>
+            <h1>Thể loại phim</h1>
+            <p>Mỗi phim thuộc một thể loại. Khách lọc phim theo thể loại ở trang cửa hàng.</p>
+        </div>
+        <a class="btn btn-primary" asp-action="Create">Thêm thể loại</a>
+    </div>
+    <div class="panel p-0 table-responsive">
+        <table class="table table-app">
+            <thead>
+                <tr>
+                    <th class="ps-4">ID</th>
+                    <th>@Html.DisplayNameFor(model => model.Name)</th>
+                    <th>Số phim</th>
+                    <th class="pe-4"></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td class="ps-4 text-muted">@item.ID</td>
+                        <td class="fw-semibold"><a asp-controller="Movies" asp-action="Index" asp-route-genreId="@item.ID">@item.Name</a></td>
+                        <td>@(item.Movies?.Count ?? 0)</td>
+                        <td class="pe-4 text-end text-nowrap">
+                            <a class="btn btn-sm btn-ghost" asp-action="Edit" asp-route-id="@item.ID">Sửa</a>
+                            <a class="btn btn-sm btn-ghost" asp-action="Details" asp-route-id="@item.ID">Xem</a>
+                            <a class="btn btn-sm btn-ghost text-danger" asp-action="Delete" asp-route-id="@item.ID">Xóa</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

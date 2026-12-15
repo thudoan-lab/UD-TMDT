@@ -1,0 +1,14 @@
+﻿<script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="~/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js"></script>
+
+<script>
+    // Thông báo kiểm tra dữ liệu phía trình duyệt bằng tiếng Việt
+    $.extend($.validator.messages, {
+        required: "Vui lòng nhập thông tin này.",
+        email: "Email chưa đúng định dạng.",
+        number: "Vui lòng nhập số.",
+        min: $.validator.format("Giá trị tối thiểu là {0}."),
+        max: $.validator.format("Giá trị tối đa là {0}."),
+        step: $.validator.format("Giá trị phải là bội số của {0}.")
+    });
+</script>

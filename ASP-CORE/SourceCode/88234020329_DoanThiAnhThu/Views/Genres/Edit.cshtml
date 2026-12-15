@@ -1,0 +1,26 @@
+@model _88234020329_DoanThiAnhThu.Models.Genre
+
+@{
+    ViewData["Title"] = "Sửa thể loại";
+}
+
+<div class="container py-4" style="max-width:640px">
+    <h1>Sửa thể loại</h1>
+    <form asp-action="Edit" class="panel mt-3">
+        <input type="hidden" asp-for="ID" />
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+        <div class="form-group mb-3">
+            <label asp-for="Name" class="control-label">Tên thể loại</label>
+            <input asp-for="Name" class="form-control" placeholder="Ví dụ: Phiêu lưu – Gia đình" />
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+        <div class="d-flex gap-2">
+            <input type="submit" value="Lưu thay đổi" class="btn btn-primary" />
+            <a class="btn btn-ghost" asp-action="Index">Hủy</a>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

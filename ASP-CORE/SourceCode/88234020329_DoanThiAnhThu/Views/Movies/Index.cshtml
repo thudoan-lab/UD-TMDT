@@ -1,0 +1,69 @@
+@model IEnumerable<_88234020329_DoanThiAnhThu.Models.Movie>
+
+@{
+    ViewData["Title"] = "Cửa hàng";
+    var genres = (List<_88234020329_DoanThiAnhThu.Models.Genre>)ViewBag.Genres;
+    int? genreId = ViewBag.GenreId;
+    string q = ViewBag.Q;
+}
+
+<section class="sky-hero">
+    <span class="cloud c1" aria-hidden="true"></span>
+    <span class="cloud c2" aria-hidden="true"></span>
+    <span class="cloud c3" aria-hidden="true"></span>
+    <div class="container">
+        <h2 class="owner">88234020329 - Đoàn Thị Anh Thư</h2>
+        <h1>Phim hoạt hình hay cho cả nhà</h1>
+        <p class="lead">Chọn phim, bỏ vào giỏ và nhận đĩa hoặc mã xem online trong 3 ngày.</p>
+        <form class="search-bar" method="get" asp-action="Index" role="search">
+            @if (genreId.HasValue) { <input type="hidden" name="genreId" value="@genreId" /> }
+            <input type="search" name="q" value="@q" placeholder="Tìm theo tên phim hoặc nội dung" aria-label="Tìm phim" />
+            <button class="btn btn-sun" type="submit">Tìm phim</button>
+        </form>
+    </div>
+</section>
+
+<div class="container">
+    <nav class="chips" aria-label="Lọc theo thể loại">
+        <a class="chip @(genreId == null ? "active" : "")" asp-action="Index" asp-route-q="@q">Tất cả</a>
+        @foreach (var g in genres)
+        {
+            <a class="chip @(genreId == g.ID ? "active" : "")" asp-action="Index" asp-route-genreId="@g.ID" asp-route-q="@q">@g.Name</a>
+        }
+    </nav>
+
+    @if (!Model.Any())
+    {
+        <div class="empty-state">
+            <h2>Chưa có phim phù hợp</h2>
+            <p class="text-muted">Thử từ khóa khác, chọn "Tất cả" hoặc thêm phim mới vào cửa hàng.</p>
+            <a class="btn btn-primary" asp-action="Create">Thêm phim</a>
+        </div>
+    }
+
+    <div class="row grid-demo g-4">
+        @foreach (var item in Model)
+        {
+            <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                <article class="ticket">
+                    <a class="ticket-poster" asp-action="Details" asp-route-id="@item.ID">
+                        <img src="@item.PicturePath" alt="Poster phim @item.Title" loading="lazy" />
+                    </a>
+                    <div class="ticket-body">
+                        <span class="genre-tag" title="@Html.DisplayNameFor(model => model.Genre)">@Html.DisplayFor(modelItem => item.GenreObj.Name)</span>
+                        <h3 class="ticket-title"><a asp-action="Details" asp-route-id="@item.ID">@Html.DisplayFor(modelItem => item.Title)</a></h3>
+                        <p class="ticket-meta">
+                            <span class="stars" aria-label="@Html.DisplayNameFor(model => model.Rated) @item.Rated trên 5">@(new string('★', (int)Math.Round(item.Rated)))@(new string('☆', 5 - (int)Math.Round(item.Rated)))</span>
+                            &nbsp;@Html.DisplayNameFor(model => model.ReleaseDate): @item.ReleaseDate.ToString("dd/MM/yyyy")
+                        </p>
+                        <p class="ticket-summary">@Html.DisplayFor(modelItem => item.Summary)</p>
+                    </div>
+                    <div class="ticket-stub">
+                        <span class="price">@Html.DisplayFor(modelItem => item.Price) <small>đ</small></span>
+                        <a class="btn btn-sun" asp-action="AddToCart" asp-route-id="@item.ID">Mua</a>
+                    </div>
+                </article>
+            </div>
+        }
+    </div>
+</div>

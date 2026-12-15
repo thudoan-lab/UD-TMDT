@@ -1,0 +1,80 @@
+@model _88234020329_DoanThiAnhThu.Models.HoaDon
+
+@{
+    ViewBag.Title = "Giỏ hàng";
+    var soLuong = Model.ChiTietHoaDons.Sum(x => x.SoLuong);
+}
+
+<div class="container py-4">
+    <h1>Giỏ hàng</h1>
+    @if (!Model.ChiTietHoaDons.Any())
+    {
+        <div class="empty-state mt-3">
+            <h2>Giỏ hàng đang trống</h2>
+            <p class="text-muted">Chọn phim ở cửa hàng và bấm Mua để thêm vào giỏ.</p>
+            <a class="btn btn-primary" asp-action="Index">Về cửa hàng</a>
+        </div>
+    }
+    else
+    {
+    <div class="row g-4 mt-1">
+        <div class="col-lg-8">
+            <div class="panel p-0 table-responsive">
+                <table id="cartTable" class="table table-app">
+                    <thead>
+                        <tr>
+                            <th class="ps-4">Sản phẩm</th>
+                            <th class="text-center">Số lượng</th>
+                            <th class="text-end">Giá</th>
+                            <th class="text-end">Thành tiền</th>
+                            <th class="pe-4"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var hoaDonChiTiet in Model.ChiTietHoaDons)
+                        {
+                            <tr>
+                                <td class="ps-4">
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img class="thumb" src="@hoaDonChiTiet.MovieObj.PicturePath" alt="" />
+                                        <span class="fw-semibold text-start">@hoaDonChiTiet.MovieObj.Title</span>
+                                    </div>
+                                </td>
+                                <td class="text-center">
+                                    <div class="qty">
+                                        <a asp-action="UpdateQuantity" asp-route-maMovies="@hoaDonChiTiet.MaMovie" asp-route-delta="-1" aria-label="Giảm 1">−</a>
+                                        <span>@hoaDonChiTiet.SoLuong</span>
+                                        <a asp-action="UpdateQuantity" asp-route-maMovies="@hoaDonChiTiet.MaMovie" asp-route-delta="1" aria-label="Tăng 1">+</a>
+                                    </div>
+                                </td>
+                                <td class="text-end">@hoaDonChiTiet.MovieObj.Price.ToString("N0")</td>
+                                <td class="text-end fw-semibold">@((hoaDonChiTiet.SoLuong * hoaDonChiTiet.MovieObj.Price).ToString("N0"))</td>
+                                <td class="pe-4 text-end">
+                                    <a class="btn btn-sm btn-ghost text-danger" asp-action="RemoveFromCart" asp-route-maMovies="@hoaDonChiTiet.MaMovie">Xóa</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3" class="text-end fw-semibold">Total:</td>
+                            <td class="text-end fw-bold">@Model.TongTien.ToString("N0")</td>
+                            <td></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+            <a class="btn btn-ghost mt-3" asp-action="Index">Continue shopping</a>
+        </div>
+        <div class="col-lg-4">
+            <aside class="panel summary-box">
+                <h2 class="h4">Tóm tắt đơn hàng</h2>
+                <div class="summary-row"><span>Số sản phẩm</span><span>@soLuong</span></div>
+                <div class="summary-row"><span>Phí giao hàng</span><span>Miễn phí</span></div>
+                <div class="summary-row summary-total"><span>Tổng tiền</span><span>@Model.TongTien.ToString("N0") đ</span></div>
+                <a class="btn btn-sun btn-lg w-100 mt-3" asp-action="Checkout">Checkout now</a>
+            </aside>
+        </div>
+    </div>
+    }
+</div>

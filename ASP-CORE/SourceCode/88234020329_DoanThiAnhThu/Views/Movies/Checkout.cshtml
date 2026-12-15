@@ -1,0 +1,63 @@
+@model _88234020329_DoanThiAnhThu.Models.ShippingDetail
+
+@{
+    ViewBag.Title = "Checkout";
+    var hoaDon = ViewBag.HoaDon as _88234020329_DoanThiAnhThu.Models.HoaDon ?? new _88234020329_DoanThiAnhThu.Models.HoaDon();
+}
+
+<div class="container py-4">
+    <h1>Check out now</h1>
+    <p class="text-muted">Please enter your details, and we'll ship your goods right away!</p>
+    <div class="row g-4">
+        <div class="col-lg-7">
+            <form asp-action="Checkout" method="post" class="panel">
+                <div asp-validation-summary="All" class="text-danger"></div>
+
+                <div class="mb-3">
+                    <label asp-for="Name" class="form-label">Họ tên người nhận</label>
+                    <input asp-for="Name" class="form-control" autocomplete="name" />
+                    <span asp-validation-for="Name" class="text-danger"></span>
+                </div>
+                <div class="row">
+                    <div class="col-sm-6 mb-3">
+                        <label asp-for="Email" class="form-label"></label>
+                        <input asp-for="Email" class="form-control" autocomplete="email" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                        <div class="form-hint">Xác nhận đơn hàng sẽ gửi về email này.</div>
+                    </div>
+                    <div class="col-sm-6 mb-3">
+                        <label asp-for="Mobile" class="form-label">Số điện thoại</label>
+                        <input asp-for="Mobile" class="form-control" autocomplete="tel" />
+                        <span asp-validation-for="Mobile" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label asp-for="Address" class="form-label">Địa chỉ giao hàng</label>
+                    <input asp-for="Address" class="form-control" autocomplete="street-address" />
+                    <span asp-validation-for="Address" class="text-danger"></span>
+                </div>
+                <div class="mb-4">
+                    <label asp-for="ReleaseDate" class="form-label"></label>
+                    <input asp-for="ReleaseDate" class="form-control" style="max-width:240px" />
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg">Hoàn thành</button>
+            </form>
+        </div>
+        <div class="col-lg-5">
+            <aside class="panel summary-box">
+                <h2 class="h4">Đơn hàng của bạn</h2>
+                @foreach (var ct in hoaDon.ChiTietHoaDons)
+                {
+                    <div class="summary-row"><span>@ct.SoLuong × @ct.MovieObj.Title</span><span>@((ct.SoLuong * ct.MovieObj.Price).ToString("N0"))</span></div>
+                }
+                <div class="summary-row summary-total"><span>Tổng tiền</span><span>@hoaDon.TongTien.ToString("N0") đ</span></div>
+                <a class="d-inline-block mt-2" asp-action="Cart">Sửa giỏ hàng</a>
+            </aside>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

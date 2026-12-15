@@ -1,0 +1,15 @@
+@{
+    ViewBag.Title = "Order Submitted";
+}
+
+<div class="container">
+    <div class="panel done-ticket">
+        <div class="check" aria-hidden="true">✓</div>
+        <h1>Thanks!</h1>
+        <p>Thanks for placing your order. We'll ship your goods as soon as possible.</p>
+        <div class="summary-row"><span>Mã đơn hàng</span><b>#@ViewBag.MaHoaDon</b></div>
+        <div class="summary-row"><span>Tổng tiền</span><b>@(((decimal)ViewBag.TongTien).ToString("N0")) đ</b></div>
+        <div class="summary-row"><span>Email xác nhận</span><b>@ViewBag.Email</b></div>
+        <a class="btn btn-sun btn-lg mt-3" asp-action="Index">Tiếp tục mua phim</a>
+    </div>
+</div>

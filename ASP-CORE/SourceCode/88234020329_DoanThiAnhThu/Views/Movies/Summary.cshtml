@@ -1,0 +1,14 @@
+@model _88234020329_DoanThiAnhThu.Models.HoaDon
+
+@{ var soLuong = Model.ChiTietHoaDons.Sum(x => x.SoLuong); }
+<div class="navbar-text cart-pill ms-lg-3">
+    <a asp-controller="Movies" asp-action="Cart" class="cart-link" aria-label="Xem giỏ hàng">
+        <b>Giỏ hàng của bạn:</b>
+        <span class="cart-count">@soLuong</span> sản phẩm,
+        <span class="cart-total">@Model.TongTien.ToString("N0") đ</span>
+    </a>
+    @if (soLuong > 0)
+    {
+        <a class="btn btn-sun btn-sm ms-2" asp-controller="Movies" asp-action="Checkout">Checkout</a>
+    }
+</div>

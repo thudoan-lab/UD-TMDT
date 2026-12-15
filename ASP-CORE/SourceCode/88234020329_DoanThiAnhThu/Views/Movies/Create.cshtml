@@ -1,0 +1,90 @@
+@model _88234020329_DoanThiAnhThu.Models.Movie
+
+@{
+    ViewData["Title"] = "Thêm phim";
+}
+
+<div class="container py-4">
+    <div class="page-head pt-0">
+        <div>
+            <h1>Thêm phim</h1>
+            <p>Điền thông tin phim và chọn poster. Không có ảnh thì cửa hàng dùng ảnh mặc định.</p>
+        </div>
+    </div>
+    <form asp-action="Create" enctype="multipart/form-data">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <div class="panel">
+                    <div class="form-group mb-3">
+                        <label asp-for="Title" class="control-label"></label>
+                        <input asp-for="Title" class="form-control" placeholder="Ví dụ: Vùng Đất Linh Hồn" />
+                        <span asp-validation-for="Title" class="text-danger"></span>
+                    </div>
+                    <div class="form-group mb-3">
+                        <label asp-for="Summary" class="control-label"></label>
+                        <textarea asp-for="Summary" class="form-control" rows="4" placeholder="Nội dung chính của phim, 2–3 câu"></textarea>
+                        <span asp-validation-for="Summary" class="text-danger"></span>
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-6 form-group mb-3">
+                            <label asp-for="GenreID" class="control-label">Thể loại</label>
+                            <select asp-for="GenreID" class="form-control form-select" asp-items="ViewBag.GenreID"></select>
+                            <input type="hidden" asp-for="Genre" />
+                            <span asp-validation-for="Genre" class="text-danger"></span>
+                            <div class="form-hint">Chưa có thể loại phù hợp? <a asp-controller="Genres" asp-action="Create">Tạo thể loại</a></div>
+                        </div>
+                        <div class="col-sm-6 form-group mb-3">
+                            <label asp-for="ReleaseDate" class="control-label"></label>
+                            <input asp-for="ReleaseDate" class="form-control" />
+                            <span asp-validation-for="ReleaseDate" class="text-danger"></span>
+                            <div class="form-hint">Chọn ngày từ hôm nay trở đi.</div>
+                        </div>
+                        <div class="col-sm-6 form-group mb-3">
+                            <label asp-for="Price" class="control-label"></label>
+                            <input asp-for="Price" class="form-control" type="number" min="5000" step="1000" />
+                            <span asp-validation-for="Price" class="text-danger"></span>
+                            <div class="form-hint">Tối thiểu 5.000 đ.</div>
+                        </div>
+                        <div class="col-sm-6 form-group mb-3">
+                            <label asp-for="Rated" class="control-label"></label>
+                            <input asp-for="Rated" class="form-control" type="number" min="1" max="5" step="0.5" />
+                            <span asp-validation-for="Rated" class="text-danger"></span>
+                            <div class="form-hint">Từ 1 đến 5 sao.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="panel">
+                    <img id="preview" class="upload-preview mb-3" src="@(string.IsNullOrEmpty(Model?.PicturePath) ? "/images/no-image.jpg" : Model.PicturePath)" alt="Xem trước poster" />
+                    <div class="form-group mb-3">
+                        <label asp-for="PictureUpload" class="control-label"></label>
+                        <input asp-for="PictureUpload" type="file" accept="image/*" class="form-control" />
+                        <span asp-validation-for="PictureUpload" class="text-danger"></span>
+                        <div class="form-hint">JPG, PNG, GIF hoặc WEBP.</div>
+                    </div>
+                    <div class="form-group d-grid gap-2">
+                        <input type="submit" value="Thêm phim" class="btn btn-primary btn-lg" />
+                        <a class="btn btn-ghost" asp-action="Manage">Hủy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    <script>
+        // Ô "Thể loại" (Genre) lấy theo ID của thể loại đang chọn
+        const sel = document.getElementById("GenreID"), genre = document.getElementById("Genre");
+        const sync = () => genre.value = sel.value;
+        sel.addEventListener("change", sync); sync();
+        // Xem trước poster khi chọn file
+        document.getElementById("PictureUpload").addEventListener("change", e => {
+            const f = e.target.files[0];
+            if (f) document.getElementById("preview").src = URL.createObjectURL(f);
+        });
+    </script>
+}

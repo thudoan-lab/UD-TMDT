@@ -1,0 +1,50 @@
+@model IEnumerable<_88234020329_DoanThiAnhThu.Models.Movie>
+
+@{
+    ViewData["Title"] = "Quản lý phim";
+}
+
+<div class="container">
+    <div class="page-head">
+        <div>
+            <h1>Quản lý phim</h1>
+            <p>@Model.Count() phim đang bán. Sửa thông tin, đổi poster hoặc xóa phim khỏi cửa hàng.</p>
+        </div>
+        <a class="btn btn-primary" asp-action="Create">Thêm phim</a>
+    </div>
+    <div class="panel p-0 table-responsive">
+        <table class="table table-app">
+            <thead>
+                <tr>
+                    <th class="ps-4">Poster</th>
+                    <th>@Html.DisplayNameFor(model => model.Title)</th>
+                    <th>@Html.DisplayNameFor(model => model.Genre)</th>
+                    <th>@Html.DisplayNameFor(model => model.ReleaseDate)</th>
+                    <th class="text-end">@Html.DisplayNameFor(model => model.Price)</th>
+                    <th class="text-center">@Html.DisplayNameFor(model => model.Rated)</th>
+                    <th>Đường dẫn ảnh</th>
+                    <th class="pe-4"></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td class="ps-4"><img class="thumb" src="@item.PicturePath" alt="" /></td>
+                        <td class="fw-semibold">@item.Title</td>
+                        <td><span class="genre-tag">@item.GenreObj?.Name</span></td>
+                        <td>@item.ReleaseDate.ToString("dd/MM/yyyy")</td>
+                        <td class="text-end">@item.Price.ToString("N0") đ</td>
+                        <td class="text-center">@item.Rated</td>
+                        <td class="text-muted small">@item.PicturePath</td>
+                        <td class="pe-4 text-end text-nowrap">
+                            <a class="btn btn-sm btn-ghost" asp-action="Edit" asp-route-id="@item.ID">Sửa</a>
+                            <a class="btn btn-sm btn-ghost" asp-action="Details" asp-route-id="@item.ID">Xem</a>
+                            <a class="btn btn-sm btn-ghost text-danger" asp-action="Delete" asp-route-id="@item.ID">Xóa</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

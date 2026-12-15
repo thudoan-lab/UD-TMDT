@@ -1,0 +1,15 @@
+# build
+**/bin/
+**/obj/
+**/publish/
+*.zip
+.vs/
+# secrets: chỉ commit appsettings.example.json
+**/appsettings.json
+# ảnh upload khi chạy (giữ ảnh mặc định)
+**/wwwroot/images/*
+!**/wwwroot/images/no-image.jpg
+.DS_Store
+
+# cấu hình VS Code dùng để chụp ảnh
+**/.vscode/settings.json

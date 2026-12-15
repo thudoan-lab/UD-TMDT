@@ -1,0 +1,23 @@
+@model _88234020329_DoanThiAnhThu.Models.Movie
+
+@{
+    ViewData["Title"] = "Xóa phim";
+}
+
+<div class="container py-4" style="max-width:720px">
+    <h1>Xóa phim này?</h1>
+    <p class="text-muted">Phim sẽ biến mất khỏi cửa hàng. Thao tác này không hoàn tác được.</p>
+    <div class="panel d-flex gap-4 align-items-center">
+        <img class="thumb" style="width:96px;height:144px" src="@Model.PicturePath" alt="" />
+        <div>
+            <h2 class="h4 mb-1">@Model.Title</h2>
+            <p class="mb-1 text-muted">@Model.GenreObj?.Name, @Model.Price.ToString("N0") đ</p>
+            <p class="mb-0 text-muted">@Html.DisplayNameFor(m => m.ReleaseDate): @Model.ReleaseDate.ToString("dd/MM/yyyy")</p>
+        </div>
+    </div>
+    <form asp-action="Delete" class="mt-4 d-flex gap-2">
+        <input type="hidden" asp-for="ID" />
+        <button type="submit" class="btn btn-danger">Xóa phim</button>
+        <a class="btn btn-ghost" asp-action="Manage">Giữ lại</a>
+    </form>
+</div>

@@ -1,0 +1,20 @@
+@model _88234020329_DoanThiAnhThu.Models.Genre
+
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<div class="container py-4" style="max-width:640px">
+    <a asp-action="Index">‹ Tất cả thể loại</a>
+    <h1 class="mt-2">@Model.Name</h1>
+    <div class="panel mt-3">
+        <dl class="detail-facts m-0">
+            <dt>Mã thể loại</dt><dd>@Model.ID</dd>
+            <dt>@Html.DisplayNameFor(m => m.Name)</dt><dd>@Model.Name</dd>
+        </dl>
+    </div>
+    <div class="d-flex gap-2 mt-3">
+        <a class="btn btn-primary" asp-controller="Movies" asp-action="Index" asp-route-genreId="@Model.ID">Xem phim thuộc thể loại này</a>
+        <a class="btn btn-ghost" asp-action="Edit" asp-route-id="@Model.ID">Sửa</a>
+    </div>
+</div>

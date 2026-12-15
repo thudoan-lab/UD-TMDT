@@ -1,0 +1,30 @@
+@model _88234020329_DoanThiAnhThu.Models.Movie
+
+@{
+    ViewData["Title"] = Model.Title;
+}
+
+<div class="container py-4">
+    <a asp-action="Index" class="d-inline-block mb-3">‹ Quay lại cửa hàng</a>
+    <div class="row g-4 g-lg-5">
+        <div class="col-md-4">
+            <img class="detail-poster" src="@Model.PicturePath" alt="Poster phim @Model.Title" />
+        </div>
+        <div class="col-md-8 col-lg-7">
+            <span class="genre-tag">@Model.GenreObj?.Name</span>
+            <h1 class="mt-2">@Model.Title</h1>
+            <p class="stars fs-5 mb-1">@(new string('★', (int)Math.Round(Model.Rated)))@(new string('☆', 5 - (int)Math.Round(Model.Rated)))</p>
+            <p style="max-width:62ch">@Model.Summary</p>
+            <dl class="detail-facts">
+                <dt>@Html.DisplayNameFor(model => model.ReleaseDate)</dt><dd>@Model.ReleaseDate.ToString("dd/MM/yyyy")</dd>
+                <dt>@Html.DisplayNameFor(model => model.Genre)</dt><dd>@Model.GenreObj?.Name</dd>
+                <dt>@Html.DisplayNameFor(model => model.Rated)</dt><dd>@Model.Rated / 5</dd>
+            </dl>
+            <div class="panel d-flex flex-wrap align-items-center gap-3">
+                <span class="price fs-3">@Html.DisplayFor(model => model.Price) <small>đ</small></span>
+                <a class="btn btn-sun btn-lg" asp-action="AddToCart" asp-route-id="@Model.ID">Mua</a>
+                <a class="btn btn-ghost ms-auto" asp-action="Edit" asp-route-id="@Model.ID">Sửa phim</a>
+            </div>
+        </div>
+    </div>
+</div>

@@ -56,3 +56,10 @@ footer {
 figure img {
    max-width: 100%;
 }
+
+/* 7.13: mobile ẩn menu ul, hiện select */
+nav ul     { display: none; }
+nav select {
+   display: inline-block;
+   width: 90%;
+}

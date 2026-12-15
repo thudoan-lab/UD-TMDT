@@ -36,7 +36,6 @@ CSS-NangCao/
     ├── Exercise01/ lab07-exercise01.html + lab07-exercise01.css
     ├── ...
     ├── Exercise12/ lab07-exercise12.html + -desktop.css + -mobile.css
-    ├── Exercise13/ lab07-exercise13.html + -desktop.css + -mobile.css   (tiếp tục từ 7.12)
     ├── ...
     └── Exercise19/ lab07-exercise19.html  (Bootstrap)
 ```
@@ -51,7 +50,7 @@ CSS-NangCao/
 | 4 | 7.14–7.18 | Transform, transition, transition nhiều thuộc tính, 12 filter, animation keyframes |
 | 5 | 7.19 | Bootstrap grid, navbar, panel, list-group, jumbotron, button, nested columns |
 
-Ghi chú: bộ ZIP gốc không có `lab07-exercise13.html` nên Exercise 7.13 được làm tiếp trên file của 7.12 và lưu riêng ở `Exercise13/`. Một số lỗi trong file gốc đã được sửa: link CSS `lab05-exercise06/07.css` → `lab07-…`, thiếu `filter:` ở `.huerotate`, `sns-serif`, thẻ `<button>` chưa đóng ở 7.19.
+Ghi chú: bộ ZIP gốc không có `lab07-exercise13.html` nên theo hướng dẫn của thầy, Exercise 7.13 được làm tiếp ngay trên bộ file của 7.12 (`Exercise12/`), không tạo trang HTML riêng; các phần thêm cho 7.13 có chú thích `7.13` trong code. Bộ file đã đối chiếu với ZIP của thầy (Lab CSS nâng cao.zip): đủ toàn bộ file HTML/CSS mẫu (kể cả `lab07-exercise12.css`), thư mục `images/` và `bootstrap/` giữ nguyên. Chỉ sửa những lỗi trong file gốc làm trang không chạy đúng: link CSS `lab05-exercise06/07.css` → `lab07-…` (7.6, 7.7), dòng `font-family { … }` viết sai cú pháp (7.10–7.12), thiếu `filter:` ở `.huerotate` (7.17), `sns-serif` (7.17), thẻ `<button>` chưa đóng (7.19).
 
 ## 5. GitHub Pages
 

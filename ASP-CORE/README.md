@@ -66,7 +66,8 @@ dotnet restore
 dotnet ef database update          # tạo bảng
 dotnet run --launch-profile http   # mở địa chỉ ở dòng "Now listening on"
 ```
-Publish lên Somee: `dotnet publish -c Release -o ./publish`, nén **nội dung** thư mục publish thành `publish.zip`, upload vào File manager của Somee và chọn *Upload and Unzip archives*.
+Publish lên Somee: `dotnet publish -c Release -o ./publish`, nén **nội dung** thư mục publish thành `publish.zip`, upload vào File manager của Somee và chọn *Upload and Extract*. File `.csproj` đã cấu hình để bản Release không kèm gói scaffold, bản dịch và runtime Linux/macOS (khoảng 51 MB, dưới hạn mức 150 MB của gói free). Khi upload lại mà file `.dll` bị khóa, tải `app_offline.htm` lên thư mục gốc trước, xong thì xóa đi.
 
 ## Website triển khai
-- URL: `http://<site-name>.somee.com` (cập nhật sau khi deploy)
+- URL: http://uehanilib88234020329.somee.com (Somee, gói free – chỉ HTTP, có banner quảng cáo)
+- GitHub: https://github.com/thudoan-lab/UD-TMDT/tree/main/ASP-CORE

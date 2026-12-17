@@ -26,6 +26,7 @@ Mỗi bài tập là một thư mục riêng, có `index.html` và `README.md` c
 | 8 | [`Advance-FE/`](Advance-FE/) | Chương 6 – Advance FE, bài tập trên lớp | https://thudoan-lab.github.io/UD-TMDT/Advance-FE/ |
 | 9 | [`Advance-FE-2/`](Advance-FE-2/) | Chương 6 – Advance FE, bài tập trên lớp 2: media query, Flexbox, Bootstrap Grid | https://thudoan-lab.github.io/UD-TMDT/Advance-FE-2/ |
 | 10 | [`Advance-FE-Homework/`](Advance-FE-Homework/) | Chương 6 – Advance FE, bài tập cá nhân: e-commerce, jQuery LMS, Flappy Bird | https://thudoan-lab.github.io/UD-TMDT/Advance-FE-Homework/ |
+| 11 | [`NodeJS/`](NodeJS/) | Node.js – Express, REST API, Socket.IO, EJS, Supabase (chạy bằng Node, không xem trên GitHub Pages) | Mã nguồn: https://github.com/thudoan-lab/UD-TMDT/tree/main/NodeJS |
 
 ## Ghi chú về việc gộp repository
 
